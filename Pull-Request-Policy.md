@@ -1,6 +1,9 @@
 ## Welcome to ICO Wizard Pull Request (PR) Policy
 
-Project is moving forward and users start ICOs with real value on the platform. I'd like to introduce a pull request policy. 
+Rationale: The project is moving forward. Our users start ICOs with real value on the platform. I'd like to introduce a pull request policy. 
+
+
+## General rules 
 
 Each PR should have:
 
@@ -21,4 +24,9 @@ Current approvers:
 - Igor Barinov
 
 
-Each of the required approvers cannot have authored or submitted the PR.
+_Important_. Each of the required approvers cannot have authored or submitted the PR.
+
+## Emergency fixes
+
+Emergency fixes without approval should be deployed to the `stage` branch.
+CI will deploy the staging branch to [https://wizard-stage.oracles.org](https://wizard-stage.oracles.org) automatically 
