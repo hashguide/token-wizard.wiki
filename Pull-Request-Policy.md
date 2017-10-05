@@ -19,3 +19,6 @@ Current approvers:
 - Jeff Christian
 - Stephan Zharkov 
 - Igor Barinov
+
+
+Each of the required approvers cannot have authored or submitted the PR.
