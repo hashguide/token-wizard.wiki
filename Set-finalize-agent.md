@@ -1,4 +1,4 @@
-Sets finalize agent of crowdsale contract
+Sets finalizeAgent contract address as a finalize agent of crowdsale contract
 
 1. Open MetaMask Chrome plugin
 
