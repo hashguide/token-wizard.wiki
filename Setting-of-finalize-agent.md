@@ -4,7 +4,7 @@
 
 3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance at this network too.
 
-4. Send transaction to the address of the crowdsale contract with the data = `0x19b667da` + `address_of_the_finalize_agent_contract`.
+4. Send transaction to the address of the **crowdsale contract** with the data = `0x19b667da` + `address_of_the_finalize_agent_contract`.
 
 where `address_of_the_finalize_agent_contract` - address of the finalize agent contract, normalized to 32 bytes (required number of zeros before address). 
 
