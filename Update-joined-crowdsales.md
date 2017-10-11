@@ -1,3 +1,5 @@
+Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contract with address `x` it will be [`x`].
+
 1. Open MetaMask Chrome plugin
 
 2. Connect to the network, where the crowdsale contract is deployed. For example `mainnet`.
