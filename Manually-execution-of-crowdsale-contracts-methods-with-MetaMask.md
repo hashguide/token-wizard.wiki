@@ -1,1 +1,0 @@
-Manually execution of crowdsale contracts methods with MetaMask
