@@ -1,4 +1,4 @@
-Transfer ownership of token contract to the address that holds collected ether, which filled at step 2 of ICO Wizard
+Transfers ownership of token contract to the address that holds collected ether, which filled at step 2 of ICO Wizard
 
 1. Open MetaMask Chrome plugin
 
