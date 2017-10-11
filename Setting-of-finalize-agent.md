@@ -8,4 +8,4 @@
 
 where `address_of_the_finalize_agent_contract` - address of the finalize agent contract, normalized to 32 bytes (required number of zeros before address). 
 
-For example, if you need to set finalize agent address `0x1be7505450bcd62b2001db8eefb9be1706db45c6` for tier the data should be: `0x19b667da0000000000000000000000001be7505450bcd62b2001db8eefb9be1706db45c6`. Amount to send should be 0.
+For example, if you need to set finalize agent address `0x1be7505450bcd62b2001db8eefb9be1706db45c6` for tier, the data should be: `0x19b667da0000000000000000000000001be7505450bcd62b2001db8eefb9be1706db45c6`. Amount to send should be 0.
