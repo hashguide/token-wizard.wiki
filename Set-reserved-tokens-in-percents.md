@@ -6,7 +6,7 @@
 
 4. Send transaction to the address of the **token contract** with the data = `0xf30f8508` + `address_for_tokens_reservation` + `0000000000000000000000000000000000000000000000000000000000000000` + `hex(number_of_percents)`.
 
-where `address_for_tokens_reservation` - address, for which tokens areserved, normalized to 32 bytes (required number of zeros before address);
+where `address_for_tokens_reservation` - address, for which tokens are reserved, normalized to 32 bytes (required number of zeros before address);
 
 `hex(number_of_percents)` - hex from number of percents, normalized to 32 bytes (required number of zeros before address). For example, we want to set *10%*. Hex from 10 will be `a` and normalized to 32 bytes will be: `000000000000000000000000000000000000000000000000000000000000000a`.
 
