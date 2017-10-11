@@ -6,7 +6,7 @@
 
 4. Send transaction to the address of the **crowdsale contract** with the data = `0x04fc7c6d` + `hex(number_of_tiers*32)` + `number_of_tiers` + `address_of_a_tier`.
 
-where `hex(number_of_tiers*32)` - hex(number_of_tiers*32), normalized to 32 bytes (required number of zeros before address). For example, if you have 1 tier `number_of_tiers*32` = 1*32 = 32. `hex(32)` = 20 and normalized to 32 bytes will be `0000000000000000000000000000000000000000000000000000000000000020` 
+where `hex(number_of_tiers*32)` - hex(number_of_tiers*32), normalized to 32 bytes (required number of zeros before address). For example, if you have 1 tier `number_of_tiers*32` = `1*32` = 32. `hex(32)` = 20 and normalized to 32 bytes will be `0000000000000000000000000000000000000000000000000000000000000020` 
 
 `number_of_tiers` - number of tiers, normalized to 32 bytes (required number of zeros before address). For example, if you have 1-tier contract it should be `0000000000000000000000000000000000000000000000000000000000000001`;
 
