@@ -1,3 +1,5 @@
+Sets finalize agent of crowdsale contract
+
 1. Open MetaMask Chrome plugin
 
 2. Connect to the network, where the crowdsale contract is deployed. For example `mainnet`.
