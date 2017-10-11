@@ -4,7 +4,7 @@
 
 3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance at this network too.
 
-4. Send transaction to the address of the **crowdsale contract** with the data = `0x2c2de40a` + `hex(n*10**decimals)`.
+4. Send transaction to the address of the **crowdsale contract** with the data = `0x2c2de40a` + `hex(n*10^decimals)`.
 
 where `n` - maxCap of the tier,
 
