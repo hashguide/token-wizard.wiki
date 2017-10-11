@@ -7,6 +7,6 @@
 ### Managing the crowdsale
 - [Changing max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Changing-max-cap-for-tier)
 
-### Deploying stage
+### Deployment stage
 - [Setting of finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Setting-of-finalize-agent)
 - [Setting of mint agent](https://github.com/oraclesorg/ico-wizard/wiki/Setting-of-mint-agent)
