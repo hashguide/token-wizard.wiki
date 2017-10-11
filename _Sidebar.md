@@ -8,6 +8,7 @@
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 
 ### Deployment stage
+- [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
 - [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
 - [Set mint agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-mint-agent)
 - [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
