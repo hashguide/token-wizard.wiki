@@ -1,8 +1,8 @@
-If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and not finalized yet, you are able to change the rate of it.
+If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and crowdsale is not finalized yet, you are able to change the rate of it.
 
 1. Open MetaMask Chrome plugin
 
-2. Connect to the network, where the crowdsale contract is deployed. For example `mainnet`.
+2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
 3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance at this network too.
 
