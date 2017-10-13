@@ -1,4 +1,4 @@
-If the tier in the crowdsale campaign, created by ICO Wizard, is updatable, you are able to change the rate of it.
+If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and not finalized yet, you are able to change the rate of it.
 
 1. Open MetaMask Chrome plugin
 
