@@ -1,8 +1,8 @@
 1. Open MetaMask Chrome plugin
 
-2. Connect to the network, where the crowdsale contract is deployed. For example `mainnet`.
+2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance at this network too.
+3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
 
 4. Send transaction to the address of the **token contract** with the data = `0xf30f8508` + `address_for_tokens_reservation` + `0000000000000000000000000000000000000000000000000000000000000000` + `hex(number_of_percents)`.
 
