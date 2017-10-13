@@ -2,9 +2,9 @@ Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contrac
 
 1. Open MetaMask Chrome plugin
 
-2. Connect to the network, where the crowdsale contract is deployed. For example `mainnet`.
+2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance at this network too.
+3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
 
 4. Send transaction to the address of the **crowdsale contract** with the data = `0x04fc7c6d` + `hex(number_of_tiers*32)` + `number_of_tiers` + `address_of_a_tier`.
 
