@@ -6,6 +6,7 @@
 
 ### Managing the crowdsale
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
+- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
 
 ### Deployment stage
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
