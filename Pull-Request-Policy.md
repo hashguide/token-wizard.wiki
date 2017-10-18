@@ -10,7 +10,7 @@ Each PR should have:
 - Description
   - a human-readable description of changes
   - a human-readable description of the purpose of the PR
-- What is it: Fix, Feature, or Refactor in Title, e.g., "Fix: price of 1 token in wei > 18 decimals"
+- What is it: (Fix), (Feature), or (Refactor) in Title, e.g., "(Fix) price of 1 token in Wei > 18 decimals"
 - (Optional) Any additional concerns or comments 
 
 Merge policy:
