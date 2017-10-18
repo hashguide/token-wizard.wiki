@@ -31,4 +31,4 @@ _Important_. Each of the required approvers cannot have authored or submitted th
 Emergency fixes without approval should be deployed to the `stage` branch.
 CI will deploy the staging branch to [https://wizard-stage.oracles.org](https://wizard-stage.oracles.org) automatically.
 
-If a fix pushed without approvers it should have "Emergency" in title, e.g., "Emergency: Fix: price of 1 token in wei > 18 decimals"
+If a fix pushed without approvers it should have "Emergency" in title, e.g., "Emergency: (Fix) price of 1 token in wei > 18 decimals"
