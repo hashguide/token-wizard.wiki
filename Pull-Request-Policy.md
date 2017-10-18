@@ -7,10 +7,11 @@ Rationale: The project is moving forward. Our users start ICOs with real value o
 
 Each PR should have:
 
-- Description
+- (Mandatory) Description
   - a human-readable description of changes
   - a human-readable description of the purpose of the PR
-- What is it: (Fix), (Feature), or (Refactor) in Title, e.g., "(Fix) price of 1 token in Wei > 18 decimals"
+- (Mandatory) What is it: (Fix), (Feature), or (Refactor) in Title, e.g., "(Fix) price of 1 token in Wei > 18 decimals"
+- (Recommended) Each PR should have one commit message and therefore should only contain one specific fix or feature. Otherwise, multiple PRs should be made
 - (Optional) Any additional concerns or comments 
 
 Merge policy:
