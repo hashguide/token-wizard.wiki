@@ -10,7 +10,7 @@ Each PR should have:
 - Description
   - a human-readable description of changes
   - a human-readable description of the purpose of the PR
-- What is it: Fix, Feature, or Refactor
+- What is it: Fix, Feature, or Refactor in Title, e.g., "Fix: price of 1 token in wei > 18 decimals"
 - (Optional) Any additional concerns or comments 
 
 Merge policy:
@@ -29,4 +29,6 @@ _Important_. Each of the required approvers cannot have authored or submitted th
 ## Emergency fixes
 
 Emergency fixes without approval should be deployed to the `stage` branch.
-CI will deploy the staging branch to [https://wizard-stage.oracles.org](https://wizard-stage.oracles.org) automatically 
+CI will deploy the staging branch to [https://wizard-stage.oracles.org](https://wizard-stage.oracles.org) automatically.
+
+If a fix pushed without approvers it should have "Emergency" in title, e.g., "Emergency: Fix: price of 1 token in wei > 18 decimals"
