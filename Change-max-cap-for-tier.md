@@ -1,3 +1,5 @@
+If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and crowdsale is not finalized yet, you are able to change the max cap of it.
+
 ## Change max cap from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
@@ -6,7 +8,7 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your crowdsale contract: crowdsale contract address and ABI are from file downloaded at step 4. CLick **Access** button.
+3. Attach to your crowdsale/tier contract: crowdsale contract address and ABI are from file downloaded at step 4. CLick **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
