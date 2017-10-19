@@ -20,7 +20,7 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **tokens** input with amount of tokens multiplied to 10 to n power. Where n is the decimals number of your token. For example, if you needed to set 250000000 tokens max cap, and your token has 18 decimals, then you should fill the **tokens** field with `250000000000000000000000000`.
+6. Fill **tokens** input with the amount of tokens multiplied to 10 to n power. Where n is the decimals number of your token. For example, if you needed to set 250000000 tokens max cap, and your token has 18 decimals, then you should fill the **tokens** field with `250000000000000000000000000`.
 
 7. Click **Write**.
 
