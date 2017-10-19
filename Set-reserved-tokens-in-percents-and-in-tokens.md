@@ -1,3 +1,39 @@
+## Set reserved tokens in percents and in tokens from MyEtherWallet
+
+1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
+
+2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in mainnet.
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
+
+3. Attach to your token contract: token contract address and ABI are from the file downloaded at step 4 of ICO Wizard. CLick **Access** button.
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
+
+4. In **Select a function** combo choose `setReservedTokensList` method
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
+
+5. In **How would you like to access your wallet?** choose any preferable option. If you chose `MetaMask/Mist`, click "Connect to Metamask". 
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
+
+6. Fill **addr** input with the address, for which tokens are reserved. Fill **inTokens** input with tokens amount multiplied to 10 to `n` power, where n is the number of token decimals (For example, we want to set *255* tokens, which decimals number is *18*. Then we should fill input with `255000000000000000000`). Fill **inPercentage** input with the amount of percents.
+
+7. Click **Write**.
+
+8. Choose 0 in **Amount to Send**. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
+
+9. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**.
+
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
+
+10. Confirm transaction in MetaMask popup.
+
+## Set reserved tokens in percents and in tokens by method signature
+
 1. Open MetaMask Chrome plugin
 
 2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
