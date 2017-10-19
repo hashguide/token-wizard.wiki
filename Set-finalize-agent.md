@@ -12,7 +12,7 @@ Sets finalizeAgent contract address as a finalize agent of crowdsale contract
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `updateJoinedCrowdsalesMultiple` method
+4. In **Select a function** combo choose `setFinalizeAgent` method
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
