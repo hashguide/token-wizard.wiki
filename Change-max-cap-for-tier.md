@@ -26,7 +26,7 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 8. Choose 0 in **Amount to Send**. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransaction.png)
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
 
 9. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**.
 
