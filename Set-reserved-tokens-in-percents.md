@@ -32,7 +32,7 @@
 
 10. Confirm transaction in MetaMask popup.
 
-Set reserved tokens in percents by method signature
+##Set reserved tokens in percents by method signature
 
 1. Open MetaMask Chrome plugin
 
