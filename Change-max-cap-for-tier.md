@@ -8,7 +8,7 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your crowdsale/tier contract: crowdsale contract address and ABI are from file downloaded at step 4. CLick **Access** button.
+3. Attach to your crowdsale/tier contract: crowdsale/tier contract address and ABI are from file downloaded at step 4. CLick **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
