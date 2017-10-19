@@ -34,8 +34,6 @@ Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contrac
 
 10. Confirm transaction in MetaMask popup.
 
-You can check the balance of tokens for user, who invested, in ICO wizard https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. It should increase.
-
 ## Update joined crowdsales by method signature
 
 1. Open MetaMask Chrome plugin
