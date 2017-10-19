@@ -18,7 +18,7 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **addr** input with the address, to be whitelisted. Set **Status** `true`. Fill **minCap** and **maxCap** with number of tokens multiplied to 10 to `n` power, where `n` is the decimals number. For example, we want to set *25* min token to buy, with token decimals number is *18*. Then we should to fill with `25000000000000000000`.
+6. Fill **addr** input with the address, to be whitelisted. Set **Status** `true`. Fill **minCap** and **maxCap** with number of tokens multiplied to 10 to `n` power, where `n` is the token decimals number. For example, we want to set *25* min token to buy, with token decimals number is *18*. Then we should to fill with `25000000000000000000`.
 
 7. Click **Write**.
 
