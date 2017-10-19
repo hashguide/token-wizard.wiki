@@ -1,12 +1,4 @@
-## Policies
-- [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
-
-## Contracts` methods
-- [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
-
-### Managing the crowdsale
-- [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
-- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+For users:
 
 ### Deployment stage
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
@@ -18,3 +10,17 @@
 - [Set reserved tokens in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-tokens)
 - [Set reserved tokens in percents and in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents-and-in-tokens)
 - [Add address to whitelist](https://github.com/oraclesorg/ico-wizard/wiki/Add-address-to-white-list)
+
+### Managing the crowdsale
+- [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
+- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+
+For contributors:
+
+## Policies
+- [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
+
+For investors:
+
+## Methods of contracts
+- [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
