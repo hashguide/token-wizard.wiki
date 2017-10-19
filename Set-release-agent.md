@@ -12,7 +12,7 @@ Sets finalizeAgent contract address as a release agent of token contract
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `updateJoinedCrowdsalesMultiple` method
+4. In **Select a function** combo choose `setReleaseAgent` method
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
