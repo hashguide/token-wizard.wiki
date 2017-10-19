@@ -34,8 +34,6 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 10. Confirm transaction in MetaMask popup.
 
-You can check the balance of tokens for user, who invested, in ICO wizard https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. It should increase.
-
 ## Change max cap from MetaMask by method signature
 
 1. Open MetaMask Chrome plugin
