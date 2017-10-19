@@ -6,7 +6,7 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your crowdsale contract: crowdsale contract address and ABI are from file downloaded at step 4. CLick **Access** button.
+3. Attach to your crowdsale contract: crowdsale contract address and ABI are from the file downloaded at step 4 of ICO Wizard. CLick **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
