@@ -20,7 +20,7 @@
 
 8. Click **Write**.
 
-9. Choose **Amount to Send** in eth in the appeared window. This is how much you will invest in eth. The **Gas Limit** will calculate automatically. Click "Generate transaction".
+9. Choose **Amount to Send** in eth in the appeared window. This is how much you will invest in eth. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransaction.png)
 
