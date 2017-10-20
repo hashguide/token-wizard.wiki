@@ -1,4 +1,4 @@
-For users:
+## For users:
 
 ### Deployment stage
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
@@ -15,10 +15,10 @@ For users:
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
 
-For contributors:
+## For contributors:
 
-## Policies
+### Policies
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
 
-For investors:
+## For investors:
 - [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
