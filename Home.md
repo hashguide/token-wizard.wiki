@@ -1,6 +1,9 @@
 ## For users:
 
 ### Deployment stage
+
+If you didn't sign all needed transactions in ICO Wizard by any reason, you'll be able to do it manually. Check all following steps, to be sure that your crowdsale is valid.
+
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
 - [Set mint agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-mint-agent)
 - [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
