@@ -8,7 +8,7 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your pricing strategy contract for tier. The pricing strategy contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The pricing strategy contract for the tier at this line: **Pricing strategy contract address for [tier name]** in the file. ABI of pricing strategy contract is under this line: **Pricing strategy contract ABI:** in the file. CLick Access button.
+3. Attach to your tier pricing strategy contract. The pricing strategy contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The pricing strategy contract for the tier at this line: **Pricing strategy contract address for [tier name]** in the file. ABI of pricing strategy contract is under this line: **Pricing strategy contract ABI:** in the file. CLick Access button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
