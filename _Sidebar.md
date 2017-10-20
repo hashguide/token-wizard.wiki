@@ -10,9 +10,7 @@
 - [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
 
 ### Deployment stage
-- [Set reserved tokens in percents](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents)
-- [Set reserved tokens in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-tokens)
-- [Set reserved tokens in percents and in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents-and-in-tokens)
+- [Set reserved tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens)
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
 - [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
 - [Set mint agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-mint-agent)
