@@ -1,4 +1,10 @@
-Sets finalizeAgent contract address as a finalize agent of crowdsale contract
+**What are we doing:**
+
+Sets finalizeAgent contract address as a finalize agent of the tier contract
+
+**When should we do:**
+
+You need to do this, if `finalizeAgent` property of the tier contract is empty.
 
 ## Set finalize agent from MyEtherWallet
 
