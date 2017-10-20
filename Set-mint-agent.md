@@ -20,7 +20,7 @@ Sets finalizeAgent contract and crowdsale contract addresses as mint agents of t
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **addr** input with the address of the **finalize agent contract**, that can be found in the file downloaded at step 4 of ICO Wizard. For **state** choose `true`.
+6. Fill **addr** input with the address of the **finalize agent contract** (last one, if you setup multiple tiers), that can be found in the file downloaded at step 4 of ICO Wizard. For **state** choose `true`.
 
 7. Click **Write**.
 
@@ -34,7 +34,7 @@ Sets finalizeAgent contract and crowdsale contract addresses as mint agents of t
 
 10. Confirm transaction in MetaMask popup.
 
-Set **crowdsale contract** as mint agent of token too. Repeat all steps, but fill **addr** input with the address of the **crowdsale contract** in step 6. 
+Set **crowdsale contract** (last **tier contract**, if you setup multiple tiers) as mint agent of token too. Repeat all steps, but fill **addr** input with the address of the **crowdsale contract** in step 6. 
 
 ## Set mint agent by method signature
 
