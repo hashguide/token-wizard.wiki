@@ -14,6 +14,7 @@
 ### Managing the crowdsale
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+- [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
 
 ## For contributors:
 
