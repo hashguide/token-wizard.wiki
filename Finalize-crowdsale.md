@@ -8,7 +8,7 @@ To make distributed from ICO Wizard tokens movable, you should finalize your cro
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your **last tier contract**. The last tier contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The last tier contract address at this line: **Crowdsale contract address for [last tier name]** in the file. ABI of crowdsale contract is under this line: **Crowdsale contract ABI:** in the file. CLick **Access** button.
+3. Attach to your **last tier contract**. The last tier contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The last tier contract address at this line: **Crowdsale contract address for [last tier name]** in the file. ABI of **crowdsale** contract is under this line: **Crowdsale contract ABI:** in the file. CLick **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
