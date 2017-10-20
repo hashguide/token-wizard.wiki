@@ -6,9 +6,9 @@
 - [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
 - [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
 - [Transfer ownership](https://github.com/oraclesorg/ico-wizard/wiki/Transfer-ownership)
-- [Set reserved tokens in percents](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents)
-- [Set reserved tokens in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-tokens)
 - [Set reserved tokens in percents and in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents-and-in-tokens)
+- [Set reserved tokens only in percents](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents)
+- [Set reserved tokens only in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-tokens)
 - [Add address to whitelist](https://github.com/oraclesorg/ico-wizard/wiki/Add-address-to-white-list)
 
 ### Managing the crowdsale
