@@ -21,6 +21,4 @@ For contributors:
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
 
 For investors:
-
-## Methods of contracts
 - [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
