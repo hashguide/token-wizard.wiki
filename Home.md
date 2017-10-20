@@ -4,6 +4,7 @@
 
 If you didn't sign all needed transactions in ICO Wizard by any reason, you'll be able to do it manually. Check all following steps, to be sure that your crowdsale is valid.
 
+- [Set reserved tokens in percents and in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents-and-in-tokens)
 - [Set reserved tokens only in percents](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents)
 - [Set reserved tokens only in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-tokens)
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
@@ -12,7 +13,6 @@ If you didn't sign all needed transactions in ICO Wizard by any reason, you'll b
 - [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
 - [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
 - [Transfer ownership](https://github.com/oraclesorg/ico-wizard/wiki/Transfer-ownership)
-- [Set reserved tokens in percents and in tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens-in-percents-and-in-tokens)
 
 ### Managing the crowdsale
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
