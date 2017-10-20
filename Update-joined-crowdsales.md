@@ -2,7 +2,7 @@
 
 Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contract with address `x` it will be [`x`]. 
 
-**When are we doing:**
+**When should we do:**
 
 You need to do this, if `joinedCrowdsales` array property of the tier contract is empty. If you have `n` tiers, you should check this property at any tier.
 
