@@ -1,4 +1,10 @@
-Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contract with address `x` it will be [`x`].
+**What are we doing:**
+
+Fills array of all tiers addresses for any tier of crowdsale. For 1-tier contract with address `x` it will be [`x`]. 
+
+**Where are we doing:**
+
+You need to do this, if `joinedCrowdsales` array property of the tier contract is empty. If you have `n` tiers, you should check this property at any tier.
 
 ## Update joined crowdsales from MyEtherWallet
 
