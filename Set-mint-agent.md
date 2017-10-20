@@ -1,5 +1,13 @@
 Sets finalizeAgent contract and crowdsale contract addresses as mint agents of token contract
 
+**What are we doing:**
+
+Sets last finalizeAgent contract and last tier contract addresses as mint agents of token contract
+
+**When should we do:**
+
+You need to do this, if `mintAgents` array property of the tier contract is empty.
+
 ## Set mint agent from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
