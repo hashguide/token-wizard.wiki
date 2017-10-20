@@ -20,7 +20,7 @@ Sets finalizeAgent contract address as a release agent of token contract
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **addr** input with the address of the **finalize agent contract**, that can be found in the file downloaded at step 4 of ICO Wizard.
+6. Fill **addr** input with the address of the **finalize agent contract** (the last one, if you setup multiple tiers), that can be found in the file downloaded at step 4 of ICO Wizard.
 
 7. Click **Write**.
 
