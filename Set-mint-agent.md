@@ -1,5 +1,3 @@
-Sets finalizeAgent contract and crowdsale contract addresses as mint agents of token contract
-
 **What are we doing:**
 
 Sets last finalizeAgent contract and last tier contract addresses as mint agents of token contract
