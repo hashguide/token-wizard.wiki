@@ -1,3 +1,5 @@
+If the crowdsale is opened, you can invest at the current tier of crowdsale (if crowdsale is whitelisted, and you are not in the white list, you will not be able to buy).
+
 ## Invest from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
@@ -6,7 +8,7 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your crowdsale contract: crowdsale contract address and ABI are from the file downloaded at step 4 of ICO Wizard. CLick **Access** button.
+3. Attach to your **tier contract**. The tier contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The tier contract address at this line: **Crowdsale contract address for [tier name]** in the file. ABI of crowdsale contract is under this line: **Crowdsale contract ABI:** in the file. CLick **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
