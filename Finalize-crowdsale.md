@@ -1,6 +1,6 @@
 To make distributed from ICO Wizard tokens movable, you should finalize your crowdsale, when the crowdsale is ended. To do this you need to send 1 transaction to the last tier of your crowdsale. If you have only one tier, you need to send a transaction to it.
 
-You can finalize crowdsale only once. Next call to finalize() will cause an error. Example of the error https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4bc3dc8b
+You can finalize crowdsale only once. Next call to finalize() will cause an error. [Example](https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4b) of the error 
 
 ## Finalize from MyEtherWallet
 
