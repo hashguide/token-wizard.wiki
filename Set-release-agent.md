@@ -4,7 +4,7 @@ Sets last finalizeAgent contract address as a release agent of token contract
 
 **When should we do:**
 
-You need to do this, if `releaseAgent` property of the tier contract is empty.
+You need to do this, if `releaseAgent` property of the token contract is empty.
 
 ## Set release agent from MyEtherWallet
 
