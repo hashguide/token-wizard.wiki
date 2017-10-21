@@ -1,6 +1,6 @@
 **What are we doing:**
 
-Sets last finalizeAgent contract and last tier contract addresses as mint agents of token contract
+Sets finalizeAgents contract and tiers contract addresses as mint agents of token contract
 
 **When should we do:**
 
@@ -26,7 +26,7 @@ You need to do this, if `mintAgents` array property of the tier contract is empt
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **addr** input with the address of the **finalize agent contract** (the last one, if you setup multiple tiers), that can be found in the file downloaded at step 4 of ICO Wizard. For **state** choose `true`.
+6. Fill **addr** input with the address of the **finalize agent contract** (you need to repeat transactions for all finalize agents, if you setup multiple tiers), that can be found in the file downloaded at step 4 of ICO Wizard. For **state** choose `true`.
 
 7. Click **Write**.
 
@@ -40,7 +40,7 @@ You need to do this, if `mintAgents` array property of the tier contract is empt
 
 10. Confirm transaction in MetaMask popup.
 
-Set **crowdsale contract** (the last **tier contract**, if you setup multiple tiers) as mint agent of token too. Repeat all steps, but fill **addr** input with the address of the **crowdsale contract** in step 6. 
+Set **crowdsale contract** (you need to repeat transactions for all **tier contract**, if you setup multiple tiers) as mint agent of token too. Repeat all steps, but fill **addr** input with the address of the **crowdsale contract** in step 6. 
 
 ## Set mint agent by method signature
 
