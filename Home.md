@@ -1,4 +1,10 @@
-## For users
+### For buyers of crowdsales
+- [How to buy a token](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
+
+### Managing the crowdsale
+- [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
+- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+- [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
 
 ### Deployment stage
 
@@ -12,15 +18,10 @@ If you didn't sign all needed transactions in ICO Wizard by any reason, you'll b
 - [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
 - [Transfer ownership](https://github.com/oraclesorg/ico-wizard/wiki/Transfer-ownership)
 
-### Managing the crowdsale
-- [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
-- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
-- [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
 
 ## For contributors
 
 ### Policies
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
 
-## For investors
-- [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
+
