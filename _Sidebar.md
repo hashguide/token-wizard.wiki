@@ -17,3 +17,6 @@
 - [Add address to whitelist](https://github.com/oraclesorg/ico-wizard/wiki/Add-address-to-white-list)
 - [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
 - [Transfer ownership](https://github.com/oraclesorg/ico-wizard/wiki/Transfer-ownership)
+
+### Deployment
+- [Netlify](https://github.com/oraclesorg/ico-wizard/wiki/Deployment-to-Netlify)
