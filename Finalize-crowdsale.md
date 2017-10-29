@@ -1,20 +1,24 @@
 To make distributed from ICO Wizard tokens movable, you should finalize your crowdsale, when the crowdsale is ended. To do this you need to send 1 transaction to the last tier of your crowdsale. If you have only one tier, you need to send a transaction to it.
 
-You can finalize crowdsale only once. Next call to finalize() will cause an error. [Example](https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4b) of the error 
+You can finalize crowdsale only once. Next call to `finalize()` will cause an error. See [example](https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4b) of the error. 
 
 ## Finalize from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
 
-2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in mainnet.
+2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in `mainnet`.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your **last tier contract**. The last tier contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The last tier contract address at this line: **Crowdsale contract address for [last tier name]** in the file. ABI of **crowdsale** contract is under this line: **Crowdsale contract ABI:** in the file. CLick **Access** button.
+3. Attach to your **last tier contract**. The last tier contract address and its ABI are taken from the file downloaded at Step 4 of ICO Wizard: 
+    * The last tier contract address is at this line: **Crowdsale contract address for [last tier name]** in the file.
+    * ABI of the **crowdsale** contract is under this line: **Crowdsale contract ABI:** in the file.
+
+    Then click **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `finalize` method
+4. In **Select a function** combo choose `finalize` method.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
