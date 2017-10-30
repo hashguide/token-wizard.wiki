@@ -1,14 +1,18 @@
-If the crowdsale is opened, you can invest at the current tier of crowdsale (if the crowdsale is whitelisted, and you are not in the white list, you will not be able to buy).
+If the crowdsale is opened, you can invest at the current tier of crowdsale. However, if the crowdsale is whitelisted, and you are not in the white list, you will not be able to buy.
 
 ## Invest from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
 
-2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in mainnet.
+2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in `mainnet`.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your **tier contract**. The tier contract address and ABI are from the file downloaded at step 4 of ICO Wizard. The tier contract address at this line: **Crowdsale contract address for [tier name]** in the file. ABI of crowdsale contract is under this line: **Crowdsale contract ABI:** in the file. CLick **Access** button.
+3. Attach to your **tier contract**. The tier contract address and its ABI are taken from the file downloaded at Step 4 of ICO Wizard: 
+    * The address of the tier contract is at this line: **Crowdsale contract address for [tier name]** in the file.
+    * ABI of the crowdsale contract is under this line: **Crowdsale contract ABI:** in the file.
+
+    Then click **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
@@ -24,15 +28,19 @@ If the crowdsale is opened, you can invest at the current tier of crowdsale (if 
 
 7. Choose **Amount to Send** in eth in the appeared window. This is how much you will invest in eth. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransaction.png)
-
-8. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**.
+![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
+ 
+8. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
 
 9. Confirm transaction in MetaMask popup.
 
-You can check the balance of tokens for user, who invested, in ICO wizard https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. It should increase.
+You can check the balance of tokens for user, who invested, in ICO wizard 
+
+https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. 
+
+It should increase.
 
 ## Invest from MetaMask by method signature
 
