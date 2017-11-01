@@ -19,6 +19,7 @@ Merge policy:
 - Feature/Refactor can be merged by approval of min 2 approvers
 
 Current approvers:
+- Franco Victorio
 - Viktor Baranov
 - Jeff Christian
 - Stephan Zharkov 
