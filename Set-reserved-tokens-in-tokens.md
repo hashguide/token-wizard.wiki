@@ -6,7 +6,10 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your token contract: token contract address and ABI are from the file downloaded at step 4 of ICO Wizard. CLick **Access** button.
+3. Attach to your **token contract**. The token contract address and its ABI are taken from the file downloaded at Step 4 of ICO Wizard:
+    * ABI of the token contract is under this line: **Token contract ABI:** in the file.
+
+    Then click **Access** button.
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
@@ -18,7 +21,10 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **addr** input with the address, for which tokens are reserved. Fill **inTokens** input with tokens amount multiplied to 10 to `n` power, where n is the number of token decimals (For example, we want to set *255* tokens, which decimals number is *18*. Then we should fill input with `255000000000000000000`). Fill **inPercentage** input with 0.
+6. Enter the data:
+    * Fill **addr** input with the address, for which tokens are reserved. 
+    * Fill **inTokens** input with tokens amount multiplied to 10 to `n` power, where `n` is the number of token decimals (For example, we want to set *255* tokens, which decimals number is *18*. Then we should fill input with `255000000000000000000`). 
+    * Fill **inPercentage** input with 0.
 
 7. Click **Write**.
 
@@ -42,8 +48,9 @@
 
 4. Send transaction to the address of the **token contract** with the data = `0xf30f8508` + `address_for_tokens_reservation` + `hex(number_of_tokens*10^decimals)` + `0000000000000000000000000000000000000000000000000000000000000000`.
 
-where `address_for_tokens_reservation` - address, for which tokens are reserved, normalized to 32 bytes (required number of zeros before address);
-
-`hex(number_of_tokens*10^decimals)` - number of tokens multiplied to 10^decimals, hexed, normalized to 32 bytes (required number of zeros before address). For example, we want to set *10* tokens, which decimals number is *18*. `number_of_tokens*10^decimals` = 10*10^18 = `10000000000000000000`. Hex from it will be `8ac7230489e80000` and normalized to 32 bytes will be: `0000000000000000000000000000000000000000000000008ac7230489e80000`.
+    where 
+    * `0xf30f8508` - signature of the method;
+    * `address_for_tokens_reservation` - address, for which tokens are reserved, normalized to 32 bytes (required number of zeros before address);
+    * `hex(number_of_tokens*10^decimals)` - number of tokens multiplied to 10^decimals, hexed, normalized to 32 bytes (required number of zeros before address). For example, we want to set *10* tokens, which decimals number is *18*. `number_of_tokens*10^decimals` = 10*10^18 = `10000000000000000000`. Hex from it will be `8ac7230489e80000` and normalized to 32 bytes will be: `0000000000000000000000000000000000000000000000008ac7230489e80000`.
 
 For example, if you need to reserve 10 tokens with decimals number *18* for wallet address `0x5f760fda9f0f313e465cd48c5f791ed5810714`, the data should be: `0xf30f8508000000000000000000000000005f760fda9f0f313e465cd48c5f791ed58107140000000000000000000000000000000000000000000000008ac7230489e800000000000000000000000000000000000000000000000000000000000000000000`. Amount to send should be 0.
