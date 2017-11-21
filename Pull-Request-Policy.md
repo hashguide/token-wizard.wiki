@@ -26,7 +26,8 @@ Current approvers:
 Inactive approvers:
 - Stephan Zharkov 
 - Jeff Christian
-Inactive approvers used to be approvers but not active currently.
+
+_Inactive approvers used to be approvers but not active currently._
 
 
 _Important_. Each of the required approvers cannot have authored or submitted the PR.
