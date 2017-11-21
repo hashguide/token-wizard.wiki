@@ -21,9 +21,12 @@ Merge policy:
 Current approvers:
 - Franco Victorio
 - Viktor Baranov
-- Jeff Christian
-- Stephan Zharkov 
 - Igor Barinov
+
+Inactive approvers:
+- Stephan Zharkov 
+- Jeff Christian
+Inactive approvers used to be approvers but not active currently.
 
 
 _Important_. Each of the required approvers cannot have authored or submitted the PR.
