@@ -23,5 +23,5 @@ If you didn't sign all needed transactions in ICO Wizard by any reason, you'll b
 
 ### Policies
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
-
+- [Source Code Structure](https://github.com/oraclesorg/ico-wizard/wiki/Source-code-structure)
 
