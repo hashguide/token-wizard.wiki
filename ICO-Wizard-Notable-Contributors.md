@@ -5,6 +5,7 @@ We appreciate contributors from the community:
 
 - Jeff Christian
 - Roman Storm
+- Stephen Arsenault
 
 ## Contributors guide
 

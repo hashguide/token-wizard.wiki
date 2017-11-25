@@ -12,22 +12,22 @@
 
 
 ### ICO Wizard DApp
-+ [Introduction](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Introduction)
-+ [Demo](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Demo)
-+ [Requirements](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Requirements)
-+ [Strategy](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Strategy)
-+ [How to run](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-How-to-run)
-    * [Local Version for Development](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
-    * [ICO Configuration](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
-    * [Contract Tests](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
-+ [Deployment Time & Gas](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Stats)
-    * [Deployment Time](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Time)
-    * [Deployment Gas Prices](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Prices)
-+ [Verifying Smart-Contracts](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Verifying-Contract)
-+ [Projects on ICO Wizard](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Projects)
-+ [Notable Contributors](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
-+ [Support](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Support)
-+ [Disclaimer](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Disclaimer)
++ [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
++ [Demo](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Demo)
++ [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
++ [Strategy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Strategy)
++ [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
+    * [Local Version for Development](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
+    * [ICO Configuration](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
+    * [Contract Tests](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
++ [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Stats)
+    * [Deployment Time](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time)
+    * [Deployment Gas Prices](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Prices)
++ [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contract)
++ [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
++ [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
++ [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
++ [Disclaimer](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Disclaimer)
 
 ***
 
