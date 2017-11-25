@@ -1,3 +1,36 @@
+![ICO Wizard DApp](https://forum.oracles.org/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
+
+# ICO Wizard DApp
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/oraclesorg/ico-wizard.svg?columns=all)](http://waffle.io/oraclesorg/ico-wizard)
+
+[![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/hyperium/hyper/master/LICENSE)
+[![Build Status](https://travis-ci.org/oraclesorg/ico-wizard.svg?branch=master)](https://travis-ci.org/oraclesorg/ico-wizard)
+[![Join the chat at https://gitter.im/oraclesorg/ico-wizard](https://badges.gitter.im/oraclesorg/ico-wizard.svg)](https://gitter.im/oraclesorg/ico-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+### **_Attention_!**
+#### __Please, read instruction or watch demo before you start to create crowdsales using ICO Wizard. Consider to deploy on the Mainnet after testing on Kovan testnet.__
+
+
+### ICO Wizard DApp
++ [Introduction](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Introduction)
++ [Demo](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Demo)
++ [Requirements](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Requirements)
++ [Strategy](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Strategy)
++ [How to run](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-How-to-run)
+    * [Local Version for Development](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
+    * [ICO Configuration](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
+    * [Contract Tests](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
++ [Deployment Time & Gas](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Stats)
+    * [Deployment Time](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Time)
+    * [Deployment Gas Prices](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Deployment-Prices)
++ [Verifying Smart-Contracts](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Verifying-Contract)
++ [Projects on ICO Wizard](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Projects)
++ [Notable Contributors](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
++ [Support](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Support)
++ [Disclaimer](https://github.com/hashguide/ico-wizard/wiki/ICO-Wizard-Disclaimer)
+
+***
+
 ### For buyers of crowdsales
 - [How to buy a token](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
 
@@ -21,7 +54,7 @@ If you didn't sign all needed transactions in ICO Wizard by any reason, you'll b
 
 ## For contributors
 
-- [Source Code Structure](https://github.com/oraclesorg/ico-wizard/wiki/Source-code-structure)
-
 ### Policies
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
+
+
