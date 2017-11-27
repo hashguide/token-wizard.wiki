@@ -6,7 +6,7 @@ ICO wizard is a tool to create token and crowdsale contracts in five simple step
 
 ICOs usually have two or more contracts. One token contract and one or more crowdsale contract plus supplemental contracts, e.g., safe math, pricing strategy, etc. Most token contracts are the same (ERC-20); most crowdsale contracts are different. Token implementation should be stable for compatibility, and it is crucial to connect token to exchanges and wallets. Crowdsale contracts on another side should follow fashion and differentiate a project from others, e.g., create a new type of FOMO, fear of missing out.
 
-This tool is free to use and open source. Although the tool is free, deploying contracts to the Ethereum network requires GAS in the form of ETHER. See "Deployment Time & Gas" part of Wiki for estimates. It is recommended to test the ICO Wizard on Kovan testnet before deploying to the main network. See below for links to Kovan Test Ether Faucets:
+This tool is free to use and open source. Although the tool is free to use, deploying contracts to the Ethereum network requires GAS in the form of ETHER. See "Deployment Time & Gas" part of Wiki for estimates. It is recommended to test the ICO Wizard on Kovan testnet before deploying to the main network. See below for links to Kovan Test Ether Faucets:
 
  [Kovan Testnet/faucet - Gitter](https://gitter.im/kovan-testnet/faucet)
 
