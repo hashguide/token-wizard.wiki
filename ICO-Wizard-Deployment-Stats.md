@@ -1,7 +1,7 @@
 
 ### Time
 
-The one-tier crowdsale contract takes ~24 minutes in total.
+The one-tier crowdsale contract takes ~7 minutes in total.
 
 Estimates for each contract:
 
