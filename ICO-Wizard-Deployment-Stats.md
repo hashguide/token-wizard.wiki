@@ -6,15 +6,15 @@ The one-tier crowdsale contract takes ~24 minutes in total.
 Estimates for each contract:
 
 
-* SafeMathLib : 02:00
+* SafeMathLib: ~00:20
 
-* Token: 04:15
+* Token: ~02:00
 
-* Pricing strategy: 01:32
+* Pricing strategy: ~00:41
 
-* Crowdsale: 04:52
+* Crowdsale: ~03:36
 
-* Finalize agent: 01:52
+* Finalize agent: ~00:20
 
 
 Estimates for each methods invocation:
@@ -37,6 +37,6 @@ Estimates for each methods invocation:
 
 _Attention_!
 
-Deploying to the Mainnet is expensive. For a contract with one tier, the price is 0.16 ETH.
+Although the ICO Wizard tool is free to use, the transactions sent to the Ethereum Network require GAS in the form of ETHER. Basic crowdsale with no reserved tokens, disabled whitelist and single tier will cost roughly 0.05 ETH in fees, this number may change on any single crowdsale submission. These amounts will also increase as you add features to your crowdsale, such as reserved tokens in quantity or percentage, whitelist enabled or multiple tiers.
 
-With the current price of 1 ETH being $412.9 USD, the price of one deployment will be $66.06 USD.
+0.05 ETH is roughly $24.98 at the current rate of $499.53 for 1 ETH.  
