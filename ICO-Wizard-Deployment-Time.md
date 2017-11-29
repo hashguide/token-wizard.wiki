@@ -1,18 +1,20 @@
 
-The one-tier crowdsale contract takes ~24 minutes in total.
+### Time
+
+The one-tier crowdsale contract takes ~7 minutes in total.
 
 Estimates for each contract:
 
 
-* SafeMathLib : 02:00
+* SafeMathLib: ~00:20
 
-* Token: 04:15
+* Token: ~02:00
 
-* Pricing strategy: 01:32
+* Pricing strategy: ~00:41
 
-* Crowdsale: 04:52
+* Crowdsale: ~03:36
 
-* Finalize agent: 01:52
+* Finalize agent: ~00:20
 
 
 Estimates for each methods invocation:
