@@ -1,41 +1,39 @@
 
-## How to verify ICO Wizard contracts in Etherscan
+**Important!:**
+All information required for verification of ICO Wizard contracts are located in a zip file. You must download it on Step 4 of ICO Wizard. There is **no** way to get it later and you'll need to repeat wizard for the new set of contracts to get the file.
 
-**Important!:** All information required for verification of ICO Wizard contracts located in a text file. You must download it on Step 4 of ICO Wizard. There is **no** way to get it later and you'll need to repeat wizard for the new set of contracts to get the file.
+Below is an example of the .zip file contents downloaded in Step 4
 
-### Crowdsale contract verification:
+![ICO Wizard Contracts File Structure from Final Step](https://github.com/oraclesorg/ico-wizard/blob/master/docs/WizardFinalStepFileStructure.png "ICO Wizard Contracts File Structure from Final Step")
 
-1. Open Etherscan verification link. For example, for the Kovan chain: [https://kovan.etherscan.io/verifyContract](https://kovan.etherscan.io/verifyContract).
-2. Fill the form inputs with the data from the file. The mapping is the following:
+### There are two files for each Contract in the ZIP file that has been submitted to the network you were connected to at the time.
 
-   2.1. **Contract address** is *Crowdsale contract address for [Tier name]*.
++ File ending with .sol is the **"Solidity Contract Code"** file, select all contents and paste in corresponding field on Etherscan.
+ 
++  The .txt file contains the **"Contract Address"**, **"Contract Name"**, and the **"Constructor Arguments ABI-encoded"** needed to fill the rest of the fields while verifying. 
 
-   2.2. **Contract Name** is *Crowdsale contract name*. Default value: `MintedTokenCappedCrowdsaleExt`
++  You also need the **:SafeMathLibExt** Library_1 Name: field filled in with the correct Contract Address from your zip file. The only contract that doesn't need the Library Name is "SafeMathLibExt" itself, the rest will need the Math operations this contract provides. 
+**Make sure you have the colon in front of Library Name. e.g., :SafeMathLibExt**
 
-   2.3. **Compiler** is *Compiler Version*. Default value is 0.4.11. You should choose a value with `commit` message inside. For example, *Compiler Version* value will be: `v0.4.11+commit.68ef5810`
+ See below for screenshots of an example contract submission for each. 
 
-   2.4. **Optimization** is *Is optimization enabled?*. Default value: `true`
+***
 
-   2.5. **Enter the Solidity Contract Code below** is *Crowdsale contract source*
+**Please note that these contract names MAY be different if you have additional features added, such as whitelist enabled, reserved tokens or multiple tiers. Always verify with your own files.**
 
-   2.6. **Constructor Arguments ABI-encoded (For contracts that accept constructor parameters)** is *Crowdsale contract ABI encoded constructor arguments for [Tier name]*
+Default Contract Name: SafeMathLibExt
+![ICO Wizard Verifying Contracts; SafeMathLibExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/SafeMathLibExt-verify-contract.png "ICO Wizard Verifying Contracts; SafeMathLibExt")
 
-3. For **Contract Library Address (For contracts that use libraries, supports up to 5 libraries)** By default, we use only one library.
+Default Contract Name: CrowdsaleTokenExt
+![ICO Wizard Verifying Contracts; CrowdsaleTokenExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/CrowdsaleTokenExt-verify-contract.png "ICO Wizard Verifying Contracts; CrowdsaleTokenExt")
 
-**Library_1 Name** type `:` and then the value of *SafeMathlLib library name* header from the file. Default value: `:SafeMathLibExt`.
+Default Contract Name: FlatPricingExt
+![ICO Wizard Verifying Contracts; FlatPricingExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/FlatPricingExt-verify-contract.png "ICO Wizard Verifying Contracts; FlatPricingExt")
 
-**Library Contract Address:** is the value of *SafeMathlLib library address* header from the file. For example: `0xe9ae538ffea453eae179e45a787ca76db619d40d`.
+Default Contract Name: MintedTokenCappedCrowdsaleExt
+![ICO Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MintedTokenCappedCrowdsaleExt-verify-contract.png "ICO Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt")
 
-4. Then click **Verify and publish** button.
+Default Contract Name: ReservedTokensFinalizeAgent
+![ICO Wizard Verifying Contracts; ReservedTokensFinalizeAgent](https://github.com/oraclesorg/ico-wizard/blob/master/docs/ReservedTokensFinalizeAgent-verify-contract.png "ICO Wizard Verifying Contracts; ReservedTokensFinalizeAgent")
 
-You can verify other contracts:
-- `SafeMathLibExt`. Unique. The example of verified [SafeMathLibExt is here](https://kovan.etherscan.io/address/0x58cfad3f53a86ebeaab117a5436aaf948d4be3cb#code).
-- `MintedTokenCappedCrowdsaleExt`. The crowdsale contract for a tier. One crowdsale may have multiple tiers. By default there is one tier. The example of verified [MintedTokenCappedCrowdsaleExt is here](https://kovan.etherscan.io/address/0x1c1e2efd273210ba642b07db36580d4b45550968#code).
-- `CrowdsaleTokenExt`. The token contract. Unique. The example of verified [CrowdsaleTokenExt is here](https://kovan.etherscan.io/address/0xd791d3bcafb29014b37956105315f15e2481b331#code).
-- `FlatPricingExt`. The pricing strategy contract. Each tier has one pricing strategy contract. The example of verified [FlatPricingExt is here](https://kovan.etherscan.io/address/0x47832db4fc8b296acec4b5bc008b42797b9bf702#code).
-- `NullFinalizeAgentExt`. The finalize agent contract for every tier that is not the last. If you have n tiers, there will be n-1 `NullFinalizeAgentExt` contract. Thus, it is used only with multiple tiers crowdsale. The example of verified [NullFinalizeAgentExt is here](https://kovan.etherscan.io/address/0x4706E44874361A3288E2233e8FB4b30369cC3e4b#code).
-- `ReservedTokensFinalizeAgent`. The finalize agent contract of the last tier. Unique. Only last finalize agent is used to finalize the crowdsale for all tiers. The example of verified [ReservedTokensFinalizeAgent is here](https://kovan.etherscan.io/address/0x032b4c44f1729eb0ccc673682463e3f4763aaade#code).
-
-Therefore, for a simple crowdsale contract with one tier you should verify 5 contracts. For a crowdsale with n-tiers you should verify 3n+2 contracts on Etherscan. 
-
-You can find values to verify each contract in the downloaded file. For steps **2.1**, **2.2**, **2.5**, **2.6** values will be different. Other values are the same for the same crowdsale.
+These contracts were made from the most basic crowdsale option available from ICO Wizard. It has a single tier, no whitelist, no reserved tokens and non modifiable. 
