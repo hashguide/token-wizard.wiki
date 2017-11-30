@@ -14,6 +14,22 @@ Below is a table for Kovan Testnet and mainnet times to deploy each contract for
 |*FinalizeAgent|00:14|00:20|1|
 |TOTAL|02:45|06:57|12|
 
+#### Estimates for each methods invocation:
+
+* setLastCrowdsale for Pricing Strategy: 00:58
+
+* updateJoinedCrowdsales: 02:00
+
+* setMintAgent: 01:30
+
+* setMintAgent: 02:10
+
+* setFinalizeAgent: 01:20
+
+* setReleaseAgent: 00:53
+
+* transferOwnership: 00:40
+
 ### Price
 
 _Attention_!
