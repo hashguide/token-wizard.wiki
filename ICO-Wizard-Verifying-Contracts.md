@@ -2,6 +2,14 @@
 **Important!:**
 All information required for verification of ICO Wizard contracts are located in a zip file. You must download it on Step 4 of ICO Wizard. There is **no** way to get it later and you'll need to repeat wizard for the new set of contracts to get the file.
 
+### Video instruction
+
+Video from Stephen how to verify smart contracts created by ICO Wizard:
+
+[![Video instruction](https://img.youtube.com/vi/IDFFptAi8-4/0.jpg)](https://www.youtube.com/watch?v=IDFFptAi8-4)
+
+### Explanation
+
 Below is an example of the .zip file contents downloaded in Step 4
 
 ![ICO Wizard Contracts File Structure from Final Step](https://github.com/oraclesorg/ico-wizard/blob/master/docs/WizardFinalStepFileStructure.png "ICO Wizard Contracts File Structure from Final Step")
