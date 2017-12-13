@@ -20,6 +20,7 @@
 ### Managing the crowdsale
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+- [Change Start & End Times](https://github.com/oraclesorg/ico-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
 - [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
 
 ### Deployment stage
