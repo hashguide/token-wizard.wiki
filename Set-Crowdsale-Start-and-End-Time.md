@@ -56,8 +56,9 @@ You need to do this, if you would like to change the Start & End times for each 
     * `0xbf5fc2ee` - the method's signature
     * `unix_timestamp` - hex encoded unix timestamp of desired time & date, normalized to 32 bytes (required number of zeros before address). 
 
-    For example, if you need to `setStartsAt` for a tier to end on December 25, 2017 at 12:00am, the unix timestamp would be `1514160000` and the hex encoded value is `5a403f80`. Take the method's signature `0xbf5fc2ee` + `000000000000000000000000000000000000000000000000000000005a403f80`. Amount to send should be 0.
-    `0xbf5fc2ee000000000000000000000000000000000000000000000000000000005a403f80`
+    For example, if you need to `setStartsAt` for a tier to end on December 25, 2017 at 12:00am, the unix timestamp would be `1514160000` and the hex encoded value is `5a403f80`. Take the method's signature `0xbf5fc2ee` + `000000000000000000000000000000000000000000000000000000005a403f80`.
+`0xbf5fc2ee000000000000000000000000000000000000000000000000000000005a403f80`
+Amount to send should be 0.
 
 ## Set setEndsAt by method signature
 
@@ -71,5 +72,6 @@ You need to do this, if you would like to change the Start & End times for each 
     * `0x6e50eb3f` - the method's signature
     * `unix_timestamp` - hex encoded unix timestamp of desired time & date, normalized to 32 bytes (required number of zeros before address). 
 
-    For example, if you need to `setEndsAt` for a tier to end on December 25, 2017 at 12:00am, the unix timestamp would be `1514160000` and the hex encoded value is `5a403f80`. Take the method's signature `0x6e50eb3f` + `000000000000000000000000000000000000000000000000000000005a403f80`. Amount to send should be 0.
-    `0x6e50eb3f000000000000000000000000000000000000000000000000000000005a403f80`
+    For example, if you need to `setEndsAt` for a tier to end on December 25, 2017 at 12:00am, the unix timestamp would be `1514160000` and the hex encoded value is `5a403f80`. Take the method's signature `0x6e50eb3f` + `000000000000000000000000000000000000000000000000000000005a403f80`.
+`0x6e50eb3f000000000000000000000000000000000000000000000000000000005a403f80`
+Amount to send should be 0.
