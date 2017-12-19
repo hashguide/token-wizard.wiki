@@ -6,6 +6,7 @@
 - [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
 - [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
 - [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
+- [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
 - [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
 - [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
 - [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
