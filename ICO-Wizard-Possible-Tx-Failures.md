@@ -29,6 +29,7 @@ You can Read and Write functions to contracts using MyEtherWallet.com by clickin
     - Add address to Crowdsale Whitelist by running the `setEarlyParticipantWhitelist` function on the Crowdsale contract.
 
 6. Transaction was sent directly from Ethereum wallet and was missing the Tx MethodID required for the "Buy" function. 
-    - Transactions directly from Ethereum wallets **MUST** include additional MethodId `0xa6f2ae3a` for transaction to be successful.
+    - Transactions directly from Ethereum wallets **MUST** include additional MethodId `0xa6f2ae3a` for transaction to be successful. See below for example from MetaMask.
+
 
 ![Example transaction from MetaMask with included additional data](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MetaMaskInvest.png "Example transaction from MetaMask with included additional data")
