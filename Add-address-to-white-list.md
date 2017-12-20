@@ -13,7 +13,7 @@
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `setReservedTokensList` method
+4. In **Select a function** combo choose `setEarlyParicipantWhitelist` method
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
