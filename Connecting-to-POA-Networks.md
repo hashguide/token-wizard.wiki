@@ -1,4 +1,4 @@
-__POA has released their Main network, read below to find out how to connect MetaMask and Parity to POA Core and Sokol networks.__
+__POA has released their Main network, read below to find out how to connect MetaMask to POA Core and Sokol networks.__
 
 ### What is MetaMask wallet?
 
