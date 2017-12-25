@@ -4,6 +4,7 @@
 - [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
 - [Strategy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Strategy)
 - [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
+- [Using POA Networks](https://github.com/oraclesorg/ico-wizard/wiki/Connecting-to-POA-Networks)
 - [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
 - [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
 - [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)

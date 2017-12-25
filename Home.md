@@ -1,10 +1,10 @@
-![ICO Wizard DApp](https://forum.oracles.org/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
+![ICO Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
 
 # ICO Wizard DApp
-[![Waffle.io - Columns and their card count](https://badge.waffle.io/oraclesorg/ico-wizard.svg?columns=all)](http://waffle.io/oraclesorg/ico-wizard)
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/poanetwork/ico-wizard.svg?columns=all)](http://waffle.io/poanetwork/ico-wizard)
 
 [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/hyperium/hyper/master/LICENSE)
-[![Build Status](https://travis-ci.org/oraclesorg/ico-wizard.svg?branch=master)](https://travis-ci.org/oraclesorg/ico-wizard)
+[![Build Status](https://travis-ci.org/poanetwork/ico-wizard.svg?branch=master)](https://travis-ci.org/poanetwork/ico-wizard)
 [![Join the chat at https://gitter.im/oraclesorg/ico-wizard](https://badges.gitter.im/oraclesorg/ico-wizard.svg)](https://gitter.im/oraclesorg/ico-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### **_Attention_!**
@@ -12,21 +12,22 @@
 
 
 ### ICO Wizard DApp
-+ [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
-+ [Demo](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Demo)
-+ [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
-+ [Strategy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Strategy)
-+ [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
-    * [Local Version for Development](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
-    * [ICO Configuration](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
-    * [Contract Tests](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
-+ [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
-+ [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
-+ [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
-+ [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
-+ [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
-+ [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
-+ [Disclaimer](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Disclaimer)
+- [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
+- [Demo](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Demo)
+- [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
+- [Strategy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Strategy)
+- [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
+    - [Local Version for Development](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
+    - [ICO Configuration](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
+    - [Contract Tests](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
+- [Using POA Networks](https://github.com/oraclesorg/ico-wizard/wiki/Connecting-to-POA-Networks)
+- [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
+- [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
+- [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
+- [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
+- [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
+- [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
+- [Disclaimer](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Disclaimer)
 
 ***
 
