@@ -34,6 +34,10 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 5. Transactions running out of gas due to user selection. Please use [ETHGasStation.info](https://ethgasstation.info/) for the current GAS price.
 
+6. Accidentally closing browser or tab. Future releases will avoid losing all information.
+
+7. Accidentally refreshing browser window, refreshing will void your current crowdsale deployment. Future releases will avoid losing all information. 
+
 ### Tips for future deployments
 
 - Try closing all browser windows and clear browser cache if you have tried deploying on multiple networks.
