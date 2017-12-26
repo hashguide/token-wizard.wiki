@@ -15,6 +15,7 @@
 
 ## Policies
 - [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
+- [Refund Policy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Refund-Policy)
 
 ## Methods of contracts
 - [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)

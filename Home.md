@@ -26,6 +26,7 @@
 - [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
 - [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
 - [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
+- [Refund Policy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Refund-Policy)
 - [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
 - [Disclaimer](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Disclaimer)
 
