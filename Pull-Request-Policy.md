@@ -23,6 +23,7 @@ Current approvers:
 - Franco Victorio
 - Viktor Baranov
 - Igor Barinov
+- Roman Storm
 
 Inactive approvers:
 - Stephan Zharkov 
@@ -35,7 +36,6 @@ _Important_. Each of the required approvers cannot have authored or submitted th
 
 ## Emergency fixes
 
-Emergency fixes without approval should be deployed to the `stage` branch.
-CI will deploy the staging branch to [https://wizard-stage.oracles.org](https://wizard-stage.oracles.org) automatically.
+Emergency fixes without approval should be tested on stage servers. A developer of an emergency fix should provide a link to staging URL. Usually, a link it provided by Netlify deployment agent.
 
 If a fix pushed without approvers it should have "Emergency" in title, e.g., "Emergency: (Fix) price of 1 token in wei > 18 decimals"
