@@ -1,3 +1,4 @@
+This information was obtained on November 30th, 2017. It may be inaccurate at the current network state. Consider using POA Sokol Testnet for your test deployments and POA Core Network for final for fast, reliable and cheaper production.
 
 ### Time
 
