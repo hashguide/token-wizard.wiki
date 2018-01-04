@@ -20,6 +20,8 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 7. Screen Shot of MetaMask Transaction History showing failures and/or Dev console error log must be included with "New Issue".
 
+8. Must work with team member to re-create the current issue best as possible to solve bugs.
+
 *There will be no refunds for crowdsales that have deployed correctly or canceled at the users request. All refund requests will be verified on Etherscan or the corresponding block explorer.*
 
 ### Will NOT Refund
@@ -37,6 +39,8 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 6. Accidentally closing browser or tab. Future releases will avoid losing all information.
 
 7. Accidentally refreshing browser window, refreshing will void your current crowdsale deployment. Future releases will avoid losing all information. 
+
+8. Any user made typo with contract creation, always double check your inputs. 
 
 ### Tips for future deployments
 
