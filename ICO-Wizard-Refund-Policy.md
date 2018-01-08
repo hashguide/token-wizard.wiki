@@ -1,4 +1,5 @@
 __POA Network will refund failed attempts at creating crowdsales with ICO Wizard.__
+__Refund Review Time: Up to 3 Days__
 
 Failed attempts for deploying Crowdsales on Main Networks will be refunded to the matching owners address, but must follow some guidelines. Future attempts at creating crowdsales on ICO Wizard should include Screen Shot of the Developer's Console during deployment of the error presented.  Please complete the requirements below to submit refund request.
 
@@ -53,3 +54,5 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 - Sometimes MetaMask will label a transaction as failed, verify with Etherscan if the Wizard completed the final step.
 
 - Ethereum Main Network Only: Check current GAS rate @ [ETHGasStation.info](https://ethgasstation.info/) and use "Custom Gas" feature to match current network rate.
+
+- Use POA Network to deploy your crowdsale as it is cheaper and much faster.
