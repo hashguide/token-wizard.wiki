@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 Welcome to the ico-wizard wiki!
 =======
 ![ICO Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
