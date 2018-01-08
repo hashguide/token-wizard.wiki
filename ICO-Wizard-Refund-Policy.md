@@ -1,4 +1,5 @@
 __POA Network will refund failed attempts at creating crowdsales with ICO Wizard.__
+__Refund Review Time: Up to 3 Days__
 
 Failed attempts for deploying Crowdsales on Main Networks will be refunded to the matching owners address, but must follow some guidelines. Future attempts at creating crowdsales on ICO Wizard should include Screen Shot of the Developer's Console during deployment of the error presented.  Please complete the requirements below to submit refund request.
 
