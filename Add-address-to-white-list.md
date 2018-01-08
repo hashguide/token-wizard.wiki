@@ -1,3 +1,6 @@
+*Note*: White list in the ICO Wizard strategy is inherited. So, If you need to setup white list for multiple tiers crowdsale manually, you should add the same whitelist object for all next tiers too. 
+For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd tier. Then you need to add it to the 3d and the 4th tiers too.
+
 ## Add address to white list from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
@@ -24,7 +27,7 @@
 6. Enter the data:
     * Fill **addr** input with the address to be whitelisted. 
     * Set **Status** to `true`. 
-    * Fill **minCap** and **maxCap** with number of tokens multiplied to 10 to `n` power, where `n` is the token decimals number. For example, we want to set *25* min token to buy, with token decimals number is *18*. Then we should to fill with `25000000000000000000`.
+    * Fill **minCap** and **maxCap** with the number of tokens multiplied to 10 to `n` power, where `n` is the token decimals number. For example, we want to set *25* min token to buy, with token decimals number is *18*. Then we should to fill with `25000000000000000000`.
 
 7. Click **Write**.
 
@@ -44,7 +47,7 @@
 
 2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
+3. Choose an account, which is the owner of crowdsale. This account should have sufficient balance in this network too.
 
 4. Send transaction to the address of the **crowdsale contract** with the data = `0x0cc91bb9` + `whitelisted_address` + `0000000000000000000000000000000000000000000000000000000000000001` + `hex(min_number_of_tokens*10^decimals)` + `hex(max_number_of_tokens*10^decimals)`, where 
     * `0x0cc91bb9` - the method's signature
