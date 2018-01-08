@@ -1,5 +1,7 @@
-*Note*: White list in the ICO Wizard strategy is inherited. So, If you need to setup white list for multiple tiers crowdsale manually, you should add the same whitelist object for all next tiers too. 
+*Note*: White list in the ICO Wizard strategy is inherited*. So, If you need to setup white list for multiple tiers crowdsale manually, you should add the same whitelist object for all next tiers too. 
 For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd tier. Then you need to add it to the 3d and the 4th tiers too.
+
+*it means, that if an address is whitelisted in the previous tier, it can buy on the next tiers too provided that the cap (hard and individual) was not redeemed earlier.
 
 ## Add address to white list from MyEtherWallet
 
