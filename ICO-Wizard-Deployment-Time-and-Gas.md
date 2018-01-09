@@ -37,4 +37,5 @@ _Attention_!
 
 Although the ICO Wizard tool is free to use, the transactions sent to the Ethereum Network require GAS in the form of ETHER. Basic crowdsale with no reserved tokens, disabled whitelist and single tier will cost roughly 0.05 ETH in fees, this number may change on any single crowdsale submission. These amounts will also increase as you add features to your crowdsale, such as reserved tokens in quantity or percentage, whitelist enabled or multiple tiers.
 
-0.05 ETH is roughly $24.98 at the current rate of $499.53 for 1 ETH.  
+__GAS Price at the time of writing was "5 Gwei", please check [EthGasStation.info](https://ethgasstation.info) for the networks current rate.__  
+__0.05 ETH is roughly $24.98 at the current rate of $499.53 for 1 ETH at the time of writing.__  
