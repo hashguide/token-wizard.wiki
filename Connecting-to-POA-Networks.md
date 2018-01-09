@@ -19,3 +19,6 @@ To connect MetaMask to POA network, you need to change the Custom RPC to one of 
 If you would like some Sokol POA tokens, go to POA Sokol faucet.
 
 [https://faucet-sokol.herokuapp.com/](https://faucet-sokol.herokuapp.com/)
+
+#### Parity node installation
+You can use `Parity` to connect to POA Networks and interact with contracts & Dapps. To find out how to start `Parity` to sync to POA network, please see [POA Wiki](https://github.com/poanetwork/wiki/wiki/POA-Installation).

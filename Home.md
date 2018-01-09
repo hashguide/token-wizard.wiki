@@ -10,8 +10,7 @@ Welcome to the ico-wizard wiki!
 [![Join the chat at https://gitter.im/oraclesorg/ico-wizard](https://badges.gitter.im/oraclesorg/ico-wizard.svg)](https://gitter.im/oraclesorg/ico-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### **_Attention_!**
-#### __Please, read instruction or watch demo before you start to create crowdsales using ICO Wizard. Consider to deploy on the Mainnet after testing on Kovan testnet.__
-
+#### __Please, read the wiki or watch demo before you start to create crowdsales using ICO Wizard. Consider deploying on the Mainnet after testing on Kovan testnet or POA's Sokol testnet.__
 
 ### ICO Wizard DApp
 - [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
