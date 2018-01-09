@@ -8,6 +8,14 @@ Video from Stephen how to verify smart contracts created by ICO Wizard:
 
 [![Video instruction](https://img.youtube.com/vi/IDFFptAi8-4/0.jpg)](https://www.youtube.com/watch?v=IDFFptAi8-4)
 
+#### ABI Bytecode not matching deployed contract
+__Sorry! The Compiled ByteCode for 'ContractName' does NOT match the Contract Creation Code for 'ContractAddress'.__  
+__Unable to Verify Contract Source Code.__
+
+If this is happening to you while trying to verify your contracts, please follow the video below to use the bytecode stored on the blockchain.
+
+[![ABI Bytecode not a match video](https://img.youtube.com/vi/f7Gz648ivhQ/0.jpg)](https://www.youtube.com/watch?v=f7Gz648ivhQ)
+
 ### Explanation
 
 Below is an example of the .zip file contents downloaded in Step 4

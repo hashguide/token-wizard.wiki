@@ -41,5 +41,5 @@ Although the ICO Wizard tool is free to use, the transactions sent to the Ethere
 ICO Wizard has implemented a GAS selection feature on Step 4. It allows you to choose how fast or slow you want your transaction mined. It uses POA Gas Oracle to get current network gas rates (main network only) and also has a custom section to adjust to your liking, but remember if it is set too low, the tx may not get mined for a while. 
 ![ICO Wizard Step 4 With Gas Oracle](https://github.com/poanetwork/ico-wizard/blob/master/docs/wizard-4.png)
 
-__GAS Price at the time of writing was "5 Gwei", please check [EthGasStation.info](https://ethgasstation.info) for the networks current rate.__
+__GAS Price at the time of writing was "5 Gwei", please check [EthGasStation.info](https://ethgasstation.info) for the networks current rate.__  
 __0.05 ETH is roughly $24.98 at the current rate of $499.53 for 1 ETH at the time of writing.__
