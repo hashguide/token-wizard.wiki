@@ -5,6 +5,7 @@ Using methods of contracts to manage your crowdsale and token contracts by sendi
 - [Investment](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
 
 ### Managing the crowdsale
+- [Change Start & End Times](https://github.com/oraclesorg/ico-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
 - [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
