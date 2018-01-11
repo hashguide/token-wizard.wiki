@@ -8,8 +8,8 @@ const networks = {
     ropsten: 3,
     rinkeby: 4,
     kovan: 42,
-    sokol POA: 77,
-    core POA: 99
+    sokolPOA: 77,
+    corePOA: 99
 }
 
 /*
