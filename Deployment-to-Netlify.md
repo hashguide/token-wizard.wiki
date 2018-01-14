@@ -3,7 +3,7 @@ In continuous deployment settings of Netlify:
 ### Deploy settings
 
 **Repository:**
-https://github.com/oraclesorg/ico-wizard
+https://github.com/poanetwork/ico-wizard
 
 **Branch:**
 master
