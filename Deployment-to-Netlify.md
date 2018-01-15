@@ -9,7 +9,7 @@ https://github.com/poanetwork/ico-wizard
 master
 
 **Build command:**
-`git submodule update --init --recursive --remote && npm run build && cp ./build/index.html ./build/invest.html && cp ./build/index.html ./build/crowdsale.html`
+`npm run build`
 
 **Publish directory:**
 build/
