@@ -2,7 +2,7 @@
 We created ICO Wizard for a crowdsale of [POA Network](https://poa.network/).
 
 Projects Created with ICO Wizard:
-- [BlockArray](http://www.blockarray.com): Supply Chain & Logistics Solutions using Hyperledger Fabric, Sawtooth, and Ethereum (and soon Oracles). Audit https://www.authio.org/audits/block-array-crowdsale . Raised **11499.99**
+- [BlockArray](http://www.blockarray.com): Supply Chain & Logistics Solutions using Hyperledger Fabric, Sawtooth, and Ethereum (and soon Oracles). Audit https://www.authio.org/audits/block-array-crowdsale . Raised **11499.99** ETH
 
 Wizard stats page. To see results you are required to have open Metamask on Mainnet: https://wizard.oracles.org/crowdsale?addr=0x3D5fb1E9d2F15D9ae5d7f4af4825FDEf03dE9685&networkID=1
 
