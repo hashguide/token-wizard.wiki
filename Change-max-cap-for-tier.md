@@ -1,5 +1,13 @@
 If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and crowdsale is not finalized yet, you are able to change the max cap of it.
 
+## Change max cap from the Manage crowdsale page
+
+1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page))
+
+2. If the tier you want to modify is updatable, you'll be able to modify the input with the max cap value.
+
+3. After changing the max cap, click the Save button and confirm the transaction.
+
 ## Change max cap from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
