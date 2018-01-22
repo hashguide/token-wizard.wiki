@@ -3,7 +3,7 @@ The DApp is tested using [jest](https://facebook.github.io/jest/). To run the te
 You can pass extra flags and arguments to jest by appending them after `--`. For example, you can run Jest in watch mode by doing:
 
 ```
-npm run test:dapp -- -w
+npm run test:dapp -- --watch
 ```
 
 To run only the specs that match `MyComponent` you can do:
