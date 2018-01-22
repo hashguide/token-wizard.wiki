@@ -37,6 +37,7 @@ Welcome to the ico-wizard wiki!
 - [How to buy a token](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
 
 ### Managing the crowdsale
+- [Manage crowdsale page](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page)
 - [Change Start & End Times](https://github.com/oraclesorg/ico-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
 - [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
