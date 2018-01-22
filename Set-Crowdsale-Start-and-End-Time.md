@@ -18,7 +18,7 @@ You need to do this, if you would like to change the Start & End times for each 
 
 2. If the tier you want to modify is updatable, you'll be able to modify the inputs with the start and end dates.
 
-3. After changing the dates, click the Save button.
+3. After changing the dates, click the Save button and confirm the transactions.
 
 ## Set StartsAt & EndsAt from MyEtherWallet
 
