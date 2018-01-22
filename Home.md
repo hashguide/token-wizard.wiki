@@ -20,6 +20,7 @@ Welcome to the ico-wizard wiki!
 - [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
     - [Local Version for Development](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
     - [ICO Configuration](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
+    - [DApp Tests](https://github.com/poanetwork/ico-wizard/wiki/DApp-tests)
     - [Contract Tests](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
 - [Using POA Networks](https://github.com/oraclesorg/ico-wizard/wiki/Connecting-to-POA-Networks)
 - [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
