@@ -3,6 +3,14 @@ For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd t
 
 *it means, that if an address is whitelisted in the previous tier, it can buy on the next tiers too provided that the cap (hard and individual) was not redeemed earlier.
 
+## Add address to white list from the Manage crowdsale page
+
+1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page))
+
+2. If the tier you want to modify is updatable, you'll be able to add an address to the whitelist. Add all the addresses you want to include in the whitelist, along with their min and max allowed tokens.
+
+3. After adding the addresses, click the Save button and confirm the transaction.
+
 ## Add address to white list from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
