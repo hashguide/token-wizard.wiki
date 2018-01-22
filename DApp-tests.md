@@ -1,4 +1,4 @@
-The dapp is tested using [jest](https://facebook.github.io/jest/). To run the tests, execute `npm run test:dapp`.
+The DApp is tested using [jest](https://facebook.github.io/jest/). To run the tests, execute `npm run test:dapp`.
 
 You can pass extra flags and arguments to jest by appending them after `--`. For example, you can run Jest in watch mode by doing:
 
