@@ -2,6 +2,14 @@ To make distributed from ICO Wizard tokens movable, you should finalize your cro
 
 You can finalize crowdsale only once. Next call to `finalize()` will cause an error. See [example](https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4b) of the error. 
 
+## Finalize from the Manage crowdsale page
+
+1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page))
+
+2. If the crowdsale is ended and has not been finalized yet, the Finalize button will be enabled. Click it.
+
+3. Confirm the transaction.
+
 ## Finalize from MyEtherWallet
 
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
