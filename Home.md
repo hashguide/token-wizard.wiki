@@ -1,0 +1,63 @@
+Welcome to the ico-wizard wiki!
+=======
+![ICO Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
+
+# ICO Wizard DApp
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/poanetwork/ico-wizard.svg?columns=all)](http://waffle.io/poanetwork/ico-wizard)
+
+[![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/hyperium/hyper/master/LICENSE)
+[![Build Status](https://travis-ci.org/poanetwork/ico-wizard.svg?branch=master)](https://travis-ci.org/poanetwork/ico-wizard)
+[![Join the chat at https://gitter.im/oraclesorg/ico-wizard](https://badges.gitter.im/oraclesorg/ico-wizard.svg)](https://gitter.im/oraclesorg/ico-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+
+### **_Attention_!**
+#### __Please, read the wiki or watch demo before you start to create crowdsales using ICO Wizard. Consider deploying on the Mainnet after testing on Kovan testnet or POA's Sokol testnet.__
+
+### ICO Wizard DApp
+- [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
+- [Demo](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Demo)
+- [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
+- [Strategy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Strategy)
+- [How to run](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-How-to-run)
+    - [Local Version for Development](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Local-Development-Version)
+    - [ICO Configuration](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-ICO-Configuration)
+    - [DApp Tests](https://github.com/poanetwork/ico-wizard/wiki/DApp-tests)
+    - [Contract Tests](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Contract-Tests)
+- [Using POA Networks](https://github.com/oraclesorg/ico-wizard/wiki/Connecting-to-POA-Networks)
+- [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
+- [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
+- [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
+- [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
+- [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
+- [Refund Policy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Refund-Policy)
+- [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
+- [Disclaimer](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Disclaimer)
+
+***
+
+### For buyers of crowdsales
+- [How to buy a token](https://github.com/oraclesorg/ico-wizard/wiki/Investment)
+
+### Managing the crowdsale
+- [Manage crowdsale page](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page)
+- [Change Start & End Times](https://github.com/oraclesorg/ico-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
+- [Change max cap for tier](https://github.com/oraclesorg/ico-wizard/wiki/Change-max-cap-for-tier)
+- [Change rate](https://github.com/oraclesorg/ico-wizard/wiki/Change-rate)
+- [Finalize crowdsale](https://github.com/oraclesorg/ico-wizard/wiki/Finalize-crowdsale)
+
+### Deployment stage
+
+If you didn't sign all needed transactions in ICO Wizard by any reason, you'll be able to do it manually. Check all following steps, to be sure that your crowdsale is valid.
+
+- [Set reserved tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens)
+- [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
+- [Set mint agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-mint-agent)
+- [Add address to whitelist](https://github.com/oraclesorg/ico-wizard/wiki/Add-address-to-white-list)
+- [Set finalize agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-finalize-agent)
+- [Set release agent](https://github.com/oraclesorg/ico-wizard/wiki/Set-release-agent)
+- [Transfer ownership](https://github.com/oraclesorg/ico-wizard/wiki/Transfer-ownership)
+
+
+## For contributors
+
+### Policies
+- [Pull Request Policy](https://github.com/oraclesorg/ico-wizard/wiki/Pull-Request-Policy)
