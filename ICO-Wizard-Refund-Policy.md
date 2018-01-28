@@ -27,7 +27,7 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 ## Will NOT Refund
 
-1. More than 3 deployment attempts
+1. More than 3 deployment attempts, you shouldn't be attempting more than once with errors present. Take a Screen Shot of your current error, submit an issue and wait for bug fix. 
 
 1. Crowdsales on Test Networks.
 
