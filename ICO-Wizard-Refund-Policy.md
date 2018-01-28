@@ -1,12 +1,11 @@
-__POA Network will refund failed attempts at creating crowdsales with ICO Wizard.__
-__Refund Review Time: Up to 3 Days__
+__POA Network will refund failed attempts at creating crowdsales with ICO Wizard if your case follows the policy below.__  
 
 Failed attempts for deploying Crowdsales on Main Networks will be refunded to the matching owners address, but must follow some guidelines. Future attempts at creating crowdsales on ICO Wizard should include Screen Shot of the Developer's Console during deployment of the error presented.  Please complete the requirements below to submit refund request.  
   __Refund may take up to 3 days to process.__ 
 
 __*If your deployment on Main Network fails, do not try again without trying to resolve the issue.*__
 
-### Requirements for full refund
+## Requirements for full refund
 
 1. Any complaints must be made by opening "New Issue" on the Wizard's github repository.
 
@@ -26,7 +25,9 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 *There will be no refunds for crowdsales that have deployed correctly or canceled at the users request. All refund requests will be verified on Etherscan or the corresponding block explorer.*
 
-### Will NOT Refund
+## Will NOT Refund
+
+1. More than 3 deployment attempts
 
 1. Crowdsales on Test Networks.
 
@@ -36,13 +37,15 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 4. To a different multi-sig address.
 
-5. Transactions running out of gas due to user selection. Please use [ETHGasStation.info](https://ethgasstation.info/) for the current GAS price.
+5. Transactions running out of gas due to user selection. Use the appropriate 'Gas' settings for the speed you want, refunds will not be provided if 'Custom Gas' was too low.
 
 6. Accidentally closing browser or tab. Future releases will avoid losing all information.
 
 7. Accidentally refreshing browser window, refreshing will void your current crowdsale deployment. Future releases will avoid losing all information. 
 
 8. Any user made typo with contract creation, always double check your inputs. 
+
+9. If user forgets to 'Download' the source code compressed file on 'Step 4'.
 
 ### Tips for future deployments
 
@@ -52,8 +55,8 @@ __*If your deployment on Main Network fails, do not try again without trying to 
 
 - In case of failure, take screen shots of dev console error log to submit with issue.
 
-- Sometimes MetaMask will label a transaction as failed, verify with Etherscan if the Wizard completed the final step.
+- Sometimes MetaMask will label a transaction as failed, verify with Etherscan to see if transaction was successful.
 
-- Ethereum Main Network Only: Check current GAS rate @ [ETHGasStation.info](https://ethgasstation.info/) and use "Custom Gas" feature to match current network rate.
+- ICO Wizard has built in `GAS Price Oracle` on 'Step 3', choose the network speed you would like to pay for.
 
 - Use POA Network to deploy your crowdsale as it is cheaper and much faster.
