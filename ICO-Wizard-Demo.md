@@ -3,3 +3,6 @@ You can try the ICO Wizard on https://wizard.oracles.org/ or watch the demo belo
 
 [![Video Demo on How to use and ICO Wizard and manage Crowdsale](https://img.youtube.com/vi/Hvs1gICcXGU/0.jpg)](https://www.youtube.com/watch?v=Hvs1gICcXGU)
 
+There have been a few new features the POA team has implemented into the wizard and this new video will give you a breakdown of what they are and what they are used for.
+
+[![Video Demo on How to use and ICO Wizard and manage Crowdsale; New Features](https://img.youtube.com/vi/H9u47d3Or0U/0.jpg)](https://www.youtube.com/watch?v=H9u47d3Or0U)
