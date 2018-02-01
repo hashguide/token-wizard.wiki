@@ -1,4 +1,4 @@
-*Note*: White list in the ICO Wizard strategy is inherited*. So, If you need to setup white list for multiple tiers crowdsale manually, you should add the same whitelist object for all next tiers too. 
+*Note*: White list in the Token Wizard strategy is inherited*. So, If you need to setup white list for multiple tiers crowdsale manually, you should add the same whitelist object for all next tiers too. 
 For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd tier. Then you need to add it to the 3d and the 4th tiers too.
 
 *it means, that if an address is whitelisted in the previous tier, it can buy on the next tiers too provided that the cap (hard and individual) was not redeemed earlier.
@@ -17,22 +17,22 @@ For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd t
 
 2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in `mainnet`.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your **crowdsale/tier contract**: crowdsale/tier contract address and its ABI are taken from the file downloaded at step 4 of ICO Wizard. 
+3. Attach to your **crowdsale/tier contract**: crowdsale/tier contract address and its ABI are taken from the file downloaded at step 4 of Token Wizard. 
     * ABI of the crowdsale contract is below the line `****Crowdsale contract ABI:****`
 
     Then click **Access** button.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
 4. In **Select a function** combo choose `setEarlyParticipantWhitelist` method
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
 5. In **How would you like to access your wallet?** choose any preferable option. If you chose `MetaMask/Mist`, click "Connect to Metamask". 
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
 6. Enter the data:
     * Fill **addr** input with the address to be whitelisted. 
@@ -43,11 +43,11 @@ For example, you have 4-tiers crowdsale. You have added address *A* to the 2nd t
 
 8. Choose 0 in **Amount to Send**. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
 
 9. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
 
 10. Confirm transaction in MetaMask popup.
 
