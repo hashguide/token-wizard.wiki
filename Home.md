@@ -1,6 +1,6 @@
 Welcome to the token-wizard wiki!
 =======
-![Token Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
+![Token Wizard DApp](https://github.com/poanetwork/ico-wizard/blob/master/docs/github_head.png)
 
 # Token Wizard DApp
 [![Waffle.io - Columns and their card count](https://badge.waffle.io/poanetwork/ico-wizard.svg?columns=all)](http://waffle.io/poanetwork/ico-wizard)
