@@ -1,5 +1,5 @@
 
-If you are the owner of ICO instance, you can add parameters of created ICO to config (`./src/components/Common/config.js`) for [security reasons](https://github.com/oraclesorg/ico-wizard/issues/133).
+If you are the owner of ICO instance, you can add parameters of created ICO to config (`./src/components/Common/config.js`) for [security reasons](https://github.com/poanetwork/ico-wizard/issues/133).
 Demo config is commented in the file itself.
 ```
 // DEMO CONFIG (DO NOT DELETE THIS EXAMPLE):
