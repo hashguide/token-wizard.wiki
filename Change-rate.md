@@ -1,4 +1,4 @@
-If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and crowdsale is not finalized yet, you are able to change the rate of it.
+If the tier in the crowdsale campaign, created by Token Wizard, is updatable and crowdsale is not finalized yet, you are able to change the rate of it.
 
 ## Change rate from the Manage crowdsale page
 
@@ -14,23 +14,23 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in `mainnet`.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach a pricing strategy contract data (i.e. its address and ABI) to your tier. The pricing strategy contract address and ABI are taken from the file downloaded at Step 4 of ICO Wizard: 
+3. Attach a pricing strategy contract data (i.e. its address and ABI) to your tier. The pricing strategy contract address and ABI are taken from the file downloaded at Step 4 of Token Wizard: 
     * The address of the pricing strategy contract for the tier is at this line: **Pricing strategy contract address for [tier name]** in the file. 
     * ABI of the pricing strategy contract is under this line: **Pricing strategy contract ABI:** in the file.  
   
     Then click **Access** button.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)  
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)  
 
 4. In **Select a function** combo choose `updateRate` method
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
 5. In **How would you like to access your wallet?** choose any preferable option. If you choose `MetaMask/Mist`, click "Connect to Metamask". 
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
 6. Fill **newOneTokenInWei** input with the price of one token in wei. For example, if you need to set `rate = 1000` (1000 tokens per 1 ETH), then price for `1 token = 10^15 wei = 1000000000000000`
 
@@ -38,11 +38,11 @@ If the tier in the crowdsale campaign, created by ICO Wizard, is updatable and c
 
 8. Choose 0 in **Amount to Send**. The **Gas Limit** will be calculated automatically. Click "Generate transaction".
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionBasic.png)
 
 9. You'll see the transaction data. Click **Yes, I am sure. Make transaction.**.
 
-![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
+![](https://github.com/poanetwork/ico-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
 
 10. Confirm transaction in MetaMask popup.
 
