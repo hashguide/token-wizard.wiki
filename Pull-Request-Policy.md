@@ -1,4 +1,4 @@
-## Welcome to ICO Wizard Pull Request (PR) Policy
+## Welcome to Token Wizard Pull Request (PR) Policy
 
 Rationale: The project is moving forward. Our users start ICOs with real value on the platform. I'd like to introduce a pull request policy. 
 
