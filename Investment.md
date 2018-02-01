@@ -8,7 +8,7 @@ If the crowdsale is opened, you can invest at the current tier of crowdsale. How
 
 ![](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MyEtherWalletChooseNetwork.png)
 
-3. Attach to your **tier contract**. The tier contract address and its ABI are taken from the file downloaded at Step 4 of ICO Wizard: 
+3. Attach to your **tier contract**. The tier contract address and its ABI are taken from the file downloaded at Step 4 of Token Wizard: 
     * The address of the tier contract is at this line: **Crowdsale contract address for [tier name]** in the file.
     * ABI of the crowdsale contract is under this line: **Crowdsale contract ABI:** in the file.
 
@@ -36,7 +36,7 @@ If the crowdsale is opened, you can invest at the current tier of crowdsale. How
 
 9. Confirm transaction in MetaMask popup.
 
-You can check the balance of tokens for user, who invested, in ICO wizard 
+You can check the balance of tokens for user, who invested, in Token wizard 
 
 https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. 
 
