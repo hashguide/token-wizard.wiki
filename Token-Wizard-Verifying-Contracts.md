@@ -1,10 +1,10 @@
 
 **Important!:**
-All information required for verification of ICO Wizard contracts are located in a zip file. You must download it on Step 4 of ICO Wizard. There is **no** way to get it later and you'll need to repeat wizard for the new set of contracts to get the file.
+All information required for verification of Token Wizard contracts are located in a zip file. You must download it on Step 4 of Token Wizard. There is **no** way to get it later and you'll need to repeat wizard for the new set of contracts to get the file.
 
 ### Video instruction
 
-Video from Stephen how to verify smart contracts created by ICO Wizard:
+Video from Stephen how to verify smart contracts created by Token Wizard:
 
 [![Video instruction](https://img.youtube.com/vi/IDFFptAi8-4/0.jpg)](https://www.youtube.com/watch?v=IDFFptAi8-4)
 
@@ -20,7 +20,7 @@ If this is happening to you while trying to verify your contracts, please follow
 
 Below is an example of the .zip file contents downloaded in Step 4
 
-![ICO Wizard Contracts File Structure from Final Step](https://github.com/oraclesorg/ico-wizard/blob/master/docs/WizardFinalStepFileStructure.png "ICO Wizard Contracts File Structure from Final Step")
+![Token Wizard Contracts File Structure from Final Step](https://github.com/oraclesorg/ico-wizard/blob/master/docs/WizardFinalStepFileStructure.png "Token Wizard Contracts File Structure from Final Step")
 
 ### There are two files for each Contract in the ZIP file that has been submitted to the network you were connected to at the time.
 
@@ -38,18 +38,18 @@ Below is an example of the .zip file contents downloaded in Step 4
 **Please note that these contract names MAY be different if you have additional features added, such as whitelist enabled, reserved tokens or multiple tiers. Always verify with your own files.**
 
 Default Contract Name: SafeMathLibExt
-![ICO Wizard Verifying Contracts; SafeMathLibExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/SafeMathLibExt-verify-contract.png "ICO Wizard Verifying Contracts; SafeMathLibExt")
+![Token Wizard Verifying Contracts; SafeMathLibExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/SafeMathLibExt-verify-contract.png "Token Wizard Verifying Contracts; SafeMathLibExt")
 
 Default Contract Name: CrowdsaleTokenExt
-![ICO Wizard Verifying Contracts; CrowdsaleTokenExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/CrowdsaleTokenExt-verify-contract.png "ICO Wizard Verifying Contracts; CrowdsaleTokenExt")
+![Token Wizard Verifying Contracts; CrowdsaleTokenExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/CrowdsaleTokenExt-verify-contract.png "Token Wizard Verifying Contracts; CrowdsaleTokenExt")
 
 Default Contract Name: FlatPricingExt
-![ICO Wizard Verifying Contracts; FlatPricingExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/FlatPricingExt-verify-contract.png "ICO Wizard Verifying Contracts; FlatPricingExt")
+![Token Wizard Verifying Contracts; FlatPricingExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/FlatPricingExt-verify-contract.png "Token Wizard Verifying Contracts; FlatPricingExt")
 
 Default Contract Name: MintedTokenCappedCrowdsaleExt
-![ICO Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MintedTokenCappedCrowdsaleExt-verify-contract.png "ICO Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt")
+![Token Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt](https://github.com/oraclesorg/ico-wizard/blob/master/docs/MintedTokenCappedCrowdsaleExt-verify-contract.png "Token Wizard Verifying Contracts; MintedTokenCappedCrowdsaleExt")
 
 Default Contract Name: ReservedTokensFinalizeAgent
-![ICO Wizard Verifying Contracts; ReservedTokensFinalizeAgent](https://github.com/oraclesorg/ico-wizard/blob/master/docs/ReservedTokensFinalizeAgent-verify-contract.png "ICO Wizard Verifying Contracts; ReservedTokensFinalizeAgent")
+![Token Wizard Verifying Contracts; ReservedTokensFinalizeAgent](https://github.com/oraclesorg/ico-wizard/blob/master/docs/ReservedTokensFinalizeAgent-verify-contract.png "Token Wizard Verifying Contracts; ReservedTokensFinalizeAgent")
 
-These contracts were made from the most basic crowdsale option available from ICO Wizard. It has a single tier, no whitelist, no reserved tokens and non modifiable. 
+These contracts were made from the most basic crowdsale option available from Token Wizard. It has a single tier, no whitelist, no reserved tokens and non modifiable. 
