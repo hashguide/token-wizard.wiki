@@ -1,8 +1,8 @@
-Welcome to the ico-wizard wiki!
+Welcome to the token-wizard wiki!
 =======
-![ICO Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
+![Token Wizard DApp](https://forum.poa.network/uploads/default/original/1X/4defd4c248825a9216a247ab3c5cb1f613d7e5ef.png)
 
-# ICO Wizard DApp
+# Token Wizard DApp
 [![Waffle.io - Columns and their card count](https://badge.waffle.io/poanetwork/ico-wizard.svg?columns=all)](http://waffle.io/poanetwork/ico-wizard)
 
 [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/hyperium/hyper/master/LICENSE)
@@ -10,9 +10,9 @@ Welcome to the ico-wizard wiki!
 [![Join the chat at https://gitter.im/oraclesorg/ico-wizard](https://badges.gitter.im/oraclesorg/ico-wizard.svg)](https://gitter.im/oraclesorg/ico-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 ### **_Attention_!**
-#### __Please, read the wiki or watch demo before you start to create crowdsales using ICO Wizard. Consider deploying on the Mainnet after testing on Kovan testnet or POA's Sokol testnet.__
+#### __Please, read the wiki or watch demo before you start to create crowdsales using Token Wizard. Consider deploying on the Mainnet after testing on Kovan testnet or POA's Sokol testnet.__
 
-### ICO Wizard DApp
+### Token Wizard DApp
 - [Introduction](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Introduction)
 - [Demo](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Demo)
 - [Requirements](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Requirements)
@@ -26,7 +26,7 @@ Welcome to the ico-wizard wiki!
 - [Deployment Time & Gas](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Deployment-Time-and-Gas)
 - [Verifying Smart-Contracts](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Verifying-Contracts)
 - [Possible Tx Failures](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Possible-Tx-Failures)
-- [Projects on ICO Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
+- [Projects on Token Wizard](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Projects)
 - [Notable Contributors](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Notable-Contributors)
 - [Refund Policy](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Refund-Policy)
 - [Support](https://github.com/oraclesorg/ico-wizard/wiki/ICO-Wizard-Support)
@@ -46,7 +46,7 @@ Welcome to the ico-wizard wiki!
 
 ### Deployment stage
 
-If you didn't sign all needed transactions in ICO Wizard by any reason, you'll be able to do it manually. Check all following steps, to be sure that your crowdsale is valid.
+If you didn't sign all needed transactions in Token Wizard by any reason, you'll be able to do it manually. Check all following steps, to be sure that your crowdsale is valid.
 
 - [Set reserved tokens](https://github.com/oraclesorg/ico-wizard/wiki/Set-reserved-tokens)
 - [Update joined crowdsales](https://github.com/oraclesorg/ico-wizard/wiki/Update-joined-crowdsales)
