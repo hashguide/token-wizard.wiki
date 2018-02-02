@@ -24,6 +24,7 @@
 - [Change Start & End Times](https://github.com/poanetwork/token-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
 - [Change max cap for tier](https://github.com/poanetwork/token-wizard/wiki/Change-max-cap-for-tier)
 - [Change rate](https://github.com/poanetwork/token-wizard/wiki/Change-rate)
+- [Distribute reserved tokens](https://github.com/poanetwork/token-wizard/wiki/Distribute-reserved-tokens)
 - [Finalize crowdsale](https://github.com/poanetwork/token-wizard/wiki/Finalize-crowdsale)
 
 ### Deployment stage
