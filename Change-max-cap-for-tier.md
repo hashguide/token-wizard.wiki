@@ -1,4 +1,4 @@
-If the tier in the crowdsale campaign, created by Token Wizard, is updatable and crowdsale is not finalized yet, you are able to change the max cap of it.
+If the tier in the crowdsale campaign, created by Token Wizard, is updatable and crowdsale is not started yet, you are able to change the max cap of it.
 
 ## Change max cap from the Manage crowdsale page
 
