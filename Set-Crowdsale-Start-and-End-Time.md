@@ -14,7 +14,7 @@ You need to do this, if you would like to change the Start & End times for each 
 
 ## Set StartsAt & EndsAt from the Manage crowdsale page
 
-1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page))
+1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/token-wizard/wiki/Manage-crowdsale-page))
 
 2. If the tier you want to modify is updatable, you'll be able to modify the inputs with the start and end dates.
 
