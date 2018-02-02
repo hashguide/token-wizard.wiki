@@ -2,6 +2,8 @@ To make distributed from Token Wizard tokens movable, you should finalize your c
 
 You can finalize crowdsale only once. Next call to `finalize()` will cause an error. See [example](https://kovan.etherscan.io/tx/0xc8a5c2e7bbf6a6b25c4c8b0655e5a25fe4d47324937362c26f5c66ce4b) of the error. 
 
+*Note:* If you setup reserved tokens you should [distribute them first](https://github.com/poanetwork/token-wizard/wiki/Distribute-reserved-tokens) before finalizing crowdsale.
+
 ## Finalize from the Manage crowdsale page
 
 1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/token-wizard/wiki/Manage-crowdsale-page))
