@@ -5,14 +5,14 @@ The `setStartsAt` & `setEndsAt` functions allow you to change the exact Date and
 **When should we do it:**
 
 You need to do this if you would like to change the Start & End times for each tier. Each tier will have its own contract and address.
-- Start time can be changed only before tier is started
-- End time can be changed only before tier is ended
 
 ### While changing the times of Crowdsale tiers
 
 1. If Crowdsale tier has already begun, you cannot change the start time
 
-2. If Crowdsale has multiple tiers and you want to change `EndsAt` time for a tier that is not last, make sure you change the next tier's StartsAt time so you won't get an error for overlapping times. 
+2. If Crowdsale tier has already ended, you cannot change the end time
+
+3. If Crowdsale has multiple tiers and you want to change `EndsAt` time for a tier that is not last, make sure you change the next tier's StartsAt time so you won't get an error for overlapping times. 
 
 ## Set StartsAt & EndsAt from the Manage crowdsale page
 
