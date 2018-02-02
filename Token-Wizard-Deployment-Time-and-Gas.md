@@ -17,7 +17,7 @@ Below is a table for Kovan Testnet and mainnet times to deploy each contract for
 
 #### Estimates for each methods invocation:
 
-* setLastCrowdsale for Pricing Strategy: 00:58
+* setTier for Pricing Strategy: 00:58
 
 * updateJoinedCrowdsales: 02:00
 
