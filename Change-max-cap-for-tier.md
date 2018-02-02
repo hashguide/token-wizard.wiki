@@ -2,7 +2,7 @@ If the tier in the crowdsale campaign, created by Token Wizard, is updatable and
 
 ## Change max cap from the Manage crowdsale page
 
-1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/ico-wizard/wiki/Manage-crowdsale-page))
+1. Go to the manage crowdsale page for your crowdsales (see instructions [here](https://github.com/poanetwork/token-wizard/wiki/Manage-crowdsale-page))
 
 2. If the tier you want to modify is updatable, you'll be able to modify the input with the max cap value.
 
