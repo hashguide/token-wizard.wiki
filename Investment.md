@@ -38,7 +38,7 @@ If the crowdsale is opened, you can invest in the current tier of crowdsale. How
 
 You can check the balance of tokens for user, who invested, in Token wizard 
 
-https://wizard.oracles.org/invest?addr=[crowdsale_address]&networkID=[network_id]. 
+https://wizard.poa.network/invest?addr=[crowdsale_address]&networkID=[network_id]. 
 
 It should increase.
 
