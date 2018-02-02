@@ -19,7 +19,7 @@ restart CMD and run it `As Administrator`
 For Windows:
 
 ```
-git clone https://github.com/poanetwork/ico-wizard.git wiz
+git clone https://github.com/poanetwork/token-wizard.git wiz
 cd wiz
 git submodule update --init --recursive --remote
 npm install
@@ -30,7 +30,7 @@ npm run startWin
 Others (macOS, Linux):
 
 ```
-git clone https://github.com/poanetwork/ico-wizard.git wiz
+git clone https://github.com/poanetwork/token-wizard.git wiz
 cd wiz
 git submodule update --init --recursive --remote
 npm install
