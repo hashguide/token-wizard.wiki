@@ -1,10 +1,12 @@
 **What are we doing:**
 
-The `setStartsAt` & `setEndsAt` functions allow you to change the exact Date and Time for each Tier using unix timestamp.
+The `setStartsAt` & `setEndsAt` functions allow you to change the exact Date and Time for each Tier using unix timestamp if the tier is updatable.
 
 **When should we do it:**
 
-You need to do this, if you would like to change the Start & End times for each tier. Each tier will have its own contract and address.
+You need to do this if you would like to change the Start & End times for each tier. Each tier will have its own contract and address.
+- Start time can be changed only before tier is started
+- End time can be changed only before tier is ended
 
 ### While changing the times of Crowdsale tiers
 
@@ -64,7 +66,7 @@ You need to do this, if you would like to change the Start & End times for each 
 
 2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
+3. Choose an account, which is the owner of crowdsale. This account should have sufficient balance in this network too.
 
 4. Send transaction to the address of the tier **crowdsale contract** with the data = `0xbf5fc2ee` + `unix_timestamp`, where
     * `0xbf5fc2ee` - the method's signature
@@ -81,7 +83,7 @@ Amount to send should be 0.
 
 2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
+3. Choose an account, which is the owner of crowdsale. This account should have sufficient balance in this network too.
 
 4. Send transaction to the address of the tier **crowdsale contract** with the data = `0x6e50eb3f` + `unix_timestamp`, where
     * `0x6e50eb3f` - the method's signature
