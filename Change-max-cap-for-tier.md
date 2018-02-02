@@ -32,7 +32,7 @@ If the tier in the crowdsale campaign, created by Token Wizard, is updatable and
 
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
-6. Fill **tokens** input with the amount of tokens multiplied to 10 to n power. Where n is the decimals number of your token. For example, if you needed to set 250000000 tokens max cap, and your token has 18 decimals, then you should fill the **tokens** field with `250000000000000000000000000`.
+6. Fill **tokens** input with the number of tokens multiplied to 10 to `n` power. Where n is the decimals number of your token. For example, if you needed to set 250000000 tokens max cap, and your token has 18 decimals, then you should fill the **tokens** field with `250000000000000000000000000`.
 
 7. Click **Write**.
 
@@ -52,7 +52,7 @@ If the tier in the crowdsale campaign, created by Token Wizard, is updatable and
 
 2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
 
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
+3. Choose an account, which is the owner of crowdsale. This account should have sufficient balance in this network too.
 
 4. Send transaction to the address of the **crowdsale contract** with the data = `0x2c2de40a` + `hex(n*10^decimals)`.
 
