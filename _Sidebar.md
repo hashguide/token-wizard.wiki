@@ -8,7 +8,7 @@
 - [Deployment Time & Gas](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Deployment-Time-and-Gas)
 - [Verifying Smart-Contracts](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Verifying-Contracts)
 - [Possible Tx Failures](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Possible-Tx-Failures)
-- [Projects on ICO Wizard](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Projects)
+- [Token Wizard Projects](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Projects)
 - [Notable Contributors](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Notable-Contributors)
 - [Support](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Support)
 - [Disclaimer](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Disclaimer)
