@@ -19,7 +19,7 @@ Welcome to the token-wizard wiki!
 - [Strategy](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Strategy)
 - [How to run](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-How-to-run)
     - [Local Version for Development](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Local-Dev-Version)
-    - [ICO Configuration](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-ICO-Configuration)
+    - [Token Wizard ICO Configuration](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-ICO-Configuration)
     - [DApp Tests](https://github.com/poanetwork/token-wizard/wiki/DApp-tests)
     - [Contract Tests](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Contract-Tests)
 - [Using POA Networks](https://github.com/poanetwork/token-wizard/wiki/Connecting-to-POA-Networks)
