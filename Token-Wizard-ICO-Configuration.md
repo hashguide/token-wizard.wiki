@@ -13,12 +13,13 @@ Demo config is commented in the file itself.
   corePOA: 99
 }
 
-export const ICOConfig = {
+export const CrowdsaleConfig = {
   crowdsaleContractURL: '0xc5a21a3e32d9d614ed46e4b2352670fcb21009ee',
-  networkID: networks.sokolPOA
+  networkID: networks.sokolPOA,
+  showHeaderAndFooterInIframe: true
 };*/
 
-export const ICOConfig = { 
+export const CrowdsaleConfig = { 
     
 };
 ```
