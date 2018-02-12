@@ -15,7 +15,7 @@
 
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `setReservedTokensList` method
+4. In **Select a function** combo choose `setReservedTokensListMultiple` method
 
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
