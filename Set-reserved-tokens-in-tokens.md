@@ -1,5 +1,7 @@
 ## Set reserved tokens in tokens from MyEtherWallet
 
+*Note*: PLEASE BE CAREFUL, YOU CAN SET RESERVED TOKENS LIST ONLY ONCE.
+
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
 
 2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in mainnet.
@@ -22,9 +24,10 @@
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
 6. Enter the data:
-    * Fill **addr** input with the address, for which tokens are reserved. 
-    * Fill **inTokens** input with tokens amount multiplied to 10 to `n` power, where `n` is the number of token decimals (For example, we want to set *255* tokens, which decimals number is *18*. Then we should fill input with `255000000000000000000`). 
-    * Fill **inPercentage** input with 0.
+    * Fill **addrs** input with addresses separated by commas, for which tokens will be reserved. For example, `0xf36045454F66C7318adCDdF3B801E3bF8CfBc6a1,0x600B023698a0E6d58E79432b1EA5EfB859A6f62C`
+    * Fill **inTokens** input with tokens amount multiplied to 10 to `n` power separated by commas, where `n` is the number of token decimals (For example, we want to reserve *255* tokens for the 1st address and 500 tokens for the second address. And token has *18* decimals. Then we should fill input with `255000000000000000000,500000000000000000000`). 
+    * Fill **inPercentageUnit** input with 0 separated by commas. For example, `0,0`.
+    * Fill **inPercentageDecimals** input with 0 separated by commas. For example, `0,0`.
 
 7. Click **Write**.
 
@@ -37,20 +40,3 @@
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
 
 10. Confirm transaction in MetaMask popup.
-
-## Set reserved tokens in tokens by method signature
-
-1. Open MetaMask Chrome plugin
-
-2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
-
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
-
-4. Send transaction to the address of the **token contract** with the data = `0xf30f8508` + `address_for_tokens_reservation` + `hex(number_of_tokens*10^decimals)` + `0000000000000000000000000000000000000000000000000000000000000000`.
-
-    where 
-    * `0xf30f8508` - signature of the method;
-    * `address_for_tokens_reservation` - address, for which tokens are reserved, normalized to 32 bytes (required number of zeros before address);
-    * `hex(number_of_tokens*10^decimals)` - number of tokens multiplied to 10^decimals, hexed, normalized to 32 bytes (required number of zeros before address). For example, we want to set *10* tokens, which decimals number is *18*. `number_of_tokens*10^decimals` = 10*10^18 = `10000000000000000000`. Hex from it will be `8ac7230489e80000` and normalized to 32 bytes will be: `0000000000000000000000000000000000000000000000008ac7230489e80000`.
-
-For example, if you need to reserve 10 tokens with decimals number *18* for wallet address `0x5f760fda9f0f313e465cd48c5f791ed5810714`, the data should be: `0xf30f8508000000000000000000000000005f760fda9f0f313e465cd48c5f791ed58107140000000000000000000000000000000000000000000000008ac7230489e800000000000000000000000000000000000000000000000000000000000000000000`. Amount to send should be 0.
