@@ -23,3 +23,10 @@ export const CrowdsaleConfig = {
     
 };
 ```
+**Parameters description**:
+
+`crowdsaleContractURL` - address of crowdsale contract. If your crowdsale has multiple tiers, it is the address of anyone tier.
+
+`networkID` - ID of blockchain, where crowdsale was deployed before. You can find the list od IDs, for example [here](https://ethereum.stackexchange.com/questions/17051/how-to-select-a-network-id-or-is-there-a-list-of-network-ids/17101#17101)
+
+`showHeaderAndFooterInIframe` - show or hide wizard header and footer in iframe (`true` to show, `false` to hide)

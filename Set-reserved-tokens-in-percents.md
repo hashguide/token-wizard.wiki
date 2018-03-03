@@ -1,5 +1,7 @@
 ## Set reserved tokens in percents from MyEtherWallet
 
+*Note*: PLEASE BE CAREFUL, YOU CAN SET RESERVED TOKENS LIST ONLY ONCE.
+
 1. Go to [https://www.myetherwallet.com/#contracts](https://www.myetherwallet.com/#contracts)
 
 2. Choose the network. For example, `(ETH) Etherscan.io`, if your contract is in `mainnet`.
@@ -13,7 +15,7 @@
 
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletAttachToContract.png)
 
-4. In **Select a function** combo choose `setReservedTokensList` method
+4. In **Select a function** combo choose `setReservedTokensListMultiple` method
 
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletSelectFunction.png)
 
@@ -22,9 +24,10 @@
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletConnectToMetaMask.png)
 
 6. Enter method data:
-    * Fill **addr** input with the address, for which tokens are reserved. 
-    * Fill **inTokens** input with 0. 
-    * Fill **inPercentage** input with the amount of percents.
+    * Fill **addrs** input with addresses separated by commas, for which tokens will be reserved. For example, `0xf36045454F66C7318adCDdF3B801E3bF8CfBc6a1,0x600B023698a0E6d58E79432b1EA5EfB859A6f62C`
+    * Fill **inTokens** input with 0 separated by commas. For example, `0,0` 
+    * Fill **inPercentageUnit** input with the number of percents for each address separated by commas. For example, `20,30`, if you need to reserve 20% for the 1st address and 30% for the 2nd address.
+    * Fill **inPercentageDecimals** input with the number of decimals in percents. If percents are integers, then `0,0` should be here. Otherwise, let's say we need 20.5% for 1st address and 30.15% for 2nd address, then we need to fill here `1,2` and in the **inTokens** input: `205, 3015`.
 
 7. Click **Write**.
 
@@ -37,20 +40,3 @@
 ![](https://github.com/poanetwork/token-wizard/blob/master/docs/MyEtherWalletGenerateTransactionExtended.png)
 
 10. Confirm transaction in MetaMask popup.
-
-## Set reserved tokens in percents by method signature
-
-1. Open MetaMask Chrome plugin
-
-2. Connect to the network, where the crowdsale contract is deployed. For example, `mainnet`.
-
-3. Choose an account, which is the owner of crowdsale. This account should has sufficient balance in this network too.
-
-4. Send transaction to the address of the **token contract** with the data = `0xf30f8508` + `address_for_tokens_reservation` + `0000000000000000000000000000000000000000000000000000000000000000` + `hex(number_of_percents)`, where 
-    * `0xf30f8508` - signature of the method
-    * `address_for_tokens_reservation` - address, for which tokens are reserved, normalized to 32 bytes (required number of zeros before address);
-    * `hex(number_of_percents)` - hex from number of percents, normalized to 32 bytes (required number of zeros before address). For example, we want to set *10%*. Hex from 10 will be `a` and normalized to 32 bytes will be: 
-      * `000000000000000000000000000000000000000000000000000000000000000a`.
-
-For example, if you need to reserve 10% of total number of issued tokens for wallet address `0xf1ed4f673e15f92855ec62d04208b168831dfa`, the data should be:
-`0xf30f850800000000000000000000000000f1ed4f673e15f92855ec62d04208b168831dfa0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000a`. Amount to send should be 0.

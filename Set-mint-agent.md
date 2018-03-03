@@ -1,6 +1,6 @@
 **What are we doing:**
 
-Sets `finalizeAgents` contract and tiers contract addresses as mint agents of token contract
+Sets `finalizeAgents` contract and `tiers` contract addresses as mint agents of token contract
 
 **When should we do it:**
 
