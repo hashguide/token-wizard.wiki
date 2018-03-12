@@ -4,7 +4,6 @@ Welcome to the token-wizard wiki!
 
 # Token Wizard DApp
 [![Waffle.io - Columns and their card count](https://badge.waffle.io/poanetwork/token-wizard.svg?columns=all)](http://waffle.io/poanetwork/ico-wizard)
-
 [![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/hyperium/hyper/master/LICENSE)
 [![Build Status](https://travis-ci.org/poanetwork/token-wizard.svg?branch=master)](https://travis-ci.org/poanetwork/token-wizard)
 [![Join the chat at https://gitter.im/poanetwork/token-wizard](https://badges.gitter.im/poanetwork/token-wizard.svg)](https://gitter.im/poanetwork/token-wizard?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
