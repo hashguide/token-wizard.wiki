@@ -23,6 +23,7 @@ git clone https://github.com/poanetwork/token-wizard.git wiz
 cd wiz
 git submodule update --init --recursive --remote
 npm install
+cp .env.example .env
 npm run startWin
 ```
 
@@ -34,6 +35,7 @@ git clone https://github.com/poanetwork/token-wizard.git wiz
 cd wiz
 git submodule update --init --recursive --remote
 npm install
+cp .env.example .env
 npm start
 ```
 
