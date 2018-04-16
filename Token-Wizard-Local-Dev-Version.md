@@ -24,7 +24,7 @@ cd wiz
 git submodule update --init --recursive --remote
 npm install
 cp .env.example .env
-npm run startWin
+npm run start
 ```
 
 
