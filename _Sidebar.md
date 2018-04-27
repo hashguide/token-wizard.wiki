@@ -18,7 +18,7 @@
 - [Refund Policy](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Refund-Policy)
 
 ## Methods of contracts
-- [Investment](https://github.com/poanetwork/token-wizard/wiki/Investment)
+- [Contribution to crowdsale](https://github.com/poanetwork/token-wizard/wiki/Contribution-to-crowdsale)
 
 ### Managing the crowdsale
 - [Change Start & End Times](https://github.com/poanetwork/token-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
