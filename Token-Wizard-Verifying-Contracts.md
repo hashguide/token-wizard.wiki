@@ -28,8 +28,7 @@ Below is an example of the .zip file contents downloaded in Step 4
  
 +  The .txt file contains the **"Contract Address"**, **"Contract Name"**, and the **"Constructor Arguments ABI-encoded"** needed to fill the rest of the fields while verifying. 
 
-+  You also need the **:SafeMathLibExt** Library_1 Name: field filled in with the correct Contract Address from your zip file. The only contract that doesn't need the Library Name is "SafeMathLibExt" itself, the rest will need the Math operations this contract provides. 
-**Make sure you have the colon in front of Library Name. e.g., :SafeMathLibExt**
++  You also need the **SafeMathLibExt** Library_1 Name: field filled in with the correct Contract Address from your zip file. The only contract that doesn't need the Library Name is "SafeMathLibExt" itself, the rest will need the Math operations this contract provides.
 
  See below for screenshots of an example contract submission for each. 
 

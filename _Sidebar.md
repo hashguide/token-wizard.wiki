@@ -12,13 +12,14 @@
 - [Notable Contributors](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Notable-Contributors)
 - [Support](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Support)
 - [Disclaimer](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Disclaimer)
+- [FAQ](https://github.com/poanetwork/token-wizard/wiki/FAQ)
 
 ## Policies
 - [Pull Request Policy](https://github.com/poanetwork/token-wizard/wiki/Pull-Request-Policy)
 - [Refund Policy](https://github.com/poanetwork/token-wizard/wiki/Token-Wizard-Refund-Policy)
 
 ## Methods of contracts
-- [Investment](https://github.com/poanetwork/token-wizard/wiki/Investment)
+- [Contribution to crowdsale](https://github.com/poanetwork/token-wizard/wiki/Contribution-to-crowdsale)
 
 ### Managing the crowdsale
 - [Change Start & End Times](https://github.com/poanetwork/token-wizard/wiki/Set-Crowdsale-Start-and-End-Time)
